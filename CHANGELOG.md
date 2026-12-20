@@ -1,12 +1,13 @@
 # Histórico de versões
 
-## Não publicado
+## v2.0.0 — 2026-12-20
 
+- Repositório renomeado para `jlpt-study-hub`.
+- Compreensão Auditiva somente com o Kaishi 1.5k, sem o Core 2000: 1.500 cartões em semanas de até 55 (11 por dia útil), com término previsto junto ao Rikai.
 - Inclusão de 37 apostilas de gramática N4, com 185 pontos na sequência do Bunpro, cinco por dia.
 - Separação da preparação em aprendizado gramatical e aplicação prática.
 - Reagendamento dos sábados de prática para depois da conclusão das apostilas (23/01 a 26/06/2027, previsão).
-- Manutenção das metas e do calendário de Anki e KanjiStudy.
-- Compreensão Auditiva reduzida ao Kaishi 1.5k, sem o Core 2000, com meta de 11 cartões por dia útil até o fim do Rikai.
+- Nova release dos cinco baralhos (5.830 cartões), sem histórico de revisões.
 
 ## v1.0.0 — 2026-12-13
 

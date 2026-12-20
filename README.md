@@ -1,4 +1,4 @@
-# JLPT Flashcards
+# JLPT Study Hub
 
 Coleção de materiais de estudo para o JLPT N5 e N4, com flashcards Anki, apostilas de gramática, listas de KanjiStudy e cronogramas.
 
@@ -46,4 +46,4 @@ A segunda fase começa somente após concluir as 37 apostilas. Se a leitura atra
 
 ## Fontes e direitos
 
-Material de estudo organizado a partir de Hirakan, Rikai, Kaishi 1.5k, Core 2000, Tuttle Publishing e Bunpro, além de conteúdo autoral e adaptações. Os direitos dos materiais de terceiros permanecem com seus respectivos titulares. Não há licença geral concedida para redistribuição destes conteúdos. Manter os materiais restritos ao uso autorizado; verificar as licenças antes de compartilhar ou publicar arquivos de terceiros.
+Material de estudo organizado a partir de Hirakan, Rikai, Kaishi 1.5k, Tuttle Publishing e Bunpro, além de conteúdo autoral e adaptações. Os direitos dos materiais de terceiros permanecem com seus respectivos titulares. Não há licença geral concedida para redistribuição destes conteúdos. Manter os materiais restritos ao uso autorizado; verificar as licenças antes de compartilhar ou publicar arquivos de terceiros.
