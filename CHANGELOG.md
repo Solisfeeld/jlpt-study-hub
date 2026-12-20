@@ -2,10 +2,11 @@
 
 ## Não publicado
 
-- Inclusão de 62 apostilas de gramática N4, com 185 pontos na sequência do Bunpro.
+- Inclusão de 37 apostilas de gramática N4, com 185 pontos na sequência do Bunpro, cinco por dia.
 - Separação da preparação em aprendizado gramatical e aplicação prática.
-- Reagendamento dos sábados de prática para depois da conclusão das apostilas (20/02 a 24/07/2027, previsão).
+- Reagendamento dos sábados de prática para depois da conclusão das apostilas (23/01 a 26/06/2027, previsão).
 - Manutenção das metas e do calendário de Anki e KanjiStudy.
+- Compreensão Auditiva reduzida ao Kaishi 1.5k, sem o Core 2000, com meta de 11 cartões por dia útil até o fim do Rikai.
 
 ## v1.0.0 — 2026-12-13
 
