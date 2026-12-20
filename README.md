@@ -4,16 +4,16 @@ Coleção de materiais de estudo para o JLPT N5 e N4, com flashcards Anki, apost
 
 ## Baralhos
 
-| Baralho | Cartões | Conteúdo |
-|---|---:|---|
-| Compreensão Auditiva | 1.500 | Kaishi 1.5k PT-BR |
-| Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) |
-| Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) |
-| Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) |
-| Vocabulário Sistemático Rikai | 569 | N5 (514) e N4 (55) |
-| **Total** | **5.830** | |
+| Baralho | Cartões | Conteúdo | Arquivo |
+|---|---:|---|---|
+| Compreensão Auditiva | 1.500 | Kaishi 1.5k PT-BR | [baixar `JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) |
+| Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) | [baixar `JLPT-Expressions.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Expressions.apkg) |
+| Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) | [baixar `JLPT-Kanji-Hirakan.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Kanji-Hirakan.apkg) |
+| Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) | [baixar `JLPT-Vocabulary.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary.apkg) |
+| Vocabulário Sistemático Rikai | 569 | N5 (514) e N4 (55) | [baixar `JLPT-Vocabulary-Rikai.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary-Rikai.apkg) |
+| **Total** | **5.830** | | |
 
-Os arquivos `.apkg` são disponibilizados nas **Releases** do repositório. Consulte [o catálogo de baralhos](anki/README.md) para detalhes e instruções.
+Os links **baixar** iniciam o download direto do arquivo da versão mais recente. Para ver todos os arquivos e as notas da versão, [abrir a página da Release mais recente](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest). Para organização dos subdecks e instruções de importação, [abrir o catálogo de baralhos](anki/README.md).
 
 ## Apostilas de gramática
 
@@ -30,10 +30,13 @@ Os arquivos `.apkg` são disponibilizados nas **Releases** do repositório. Cons
 
 ## Sequência de estudos do N4
 
-1. Compreensão Auditiva, Vocabulário Hirakan e Kanji Hirakan + KanjiStudy.
+1. Compreensão Auditiva (6 cartões por dia útil), Vocabulário Sistemático — N4 Tango e Kanji Hirakan + KanjiStudy.
 2. Ao terminar os cartões novos de Kanji, iniciar o Vocabulário Rikai.
 3. Ao terminar o Rikai, iniciar Gramática e Expressões.
-4. Continuar as revisões dos baralhos já concluídos.
+4. Ao terminar o Tango, aumentar a Compreensão Auditiva para 11 cartões por dia útil.
+5. Continuar as revisões dos baralhos já concluídos.
+
+O vocabulário N5 (Hirakan) não entra no cronograma N4.
 
 Em paralelo ao Anki e ao KanjiStudy, a gramática segue duas fases:
 

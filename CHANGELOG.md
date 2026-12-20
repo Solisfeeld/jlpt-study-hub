@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v2.1.0 — 2026-12-20
+
+- Compreensão Auditiva em duas fases: 6 cartões por dia útil (30 por semana) enquanto o Vocabulário Sistemático — N4 Tango estiver ativo (semanas 01 a 29) e 11 por dia útil (55 por semana) a partir da semana 30, até a semana 41.
+- `JLPT-Listening.apkg` redividido em 41 semanas; os demais pacotes permanecem iguais aos da v2.0.0.
+- Vocabulário N5 (Hirakan) fora do cronograma N4.
+- Previsão de conclusão dos cartões novos do Anki ajustada para setembro de 2027.
+- Links para a página da Release e para o download direto dos `.apkg`.
+
 ## v2.0.0 — 2026-12-20
 
 - Repositório renomeado para `jlpt-study-hub`.
