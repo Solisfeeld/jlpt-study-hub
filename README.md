@@ -6,14 +6,14 @@ Coleção de materiais de estudo para o JLPT N5 e N4, com flashcards Anki, apost
 
 | Baralho | Cartões | Conteúdo | Arquivo |
 |---|---:|---|---|
-| Compreensão Auditiva | 1.500 | Kaishi 1.5k PT-BR | [baixar `JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) |
-| Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) | [baixar `JLPT-Expressions.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Expressions.apkg) |
-| Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) | [baixar `JLPT-Kanji-Hirakan.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Kanji-Hirakan.apkg) |
-| Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) | [baixar `JLPT-Vocabulary.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary.apkg) |
-| Vocabulário Sistemático Rikai | 569 | N5 (514) e N4 (55) | [baixar `JLPT-Vocabulary-Rikai.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary-Rikai.apkg) |
+| Compreensão Auditiva | 1.500 | Kaishi 1.5k PT-BR | [`JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) |
+| Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) | [`JLPT-Expressions.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Expressions.apkg) |
+| Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) | [`JLPT-Kanji-Hirakan.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Kanji-Hirakan.apkg) |
+| Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) | [`JLPT-Vocabulary.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary.apkg) |
+| Vocabulário Sistemático Rikai | 569 | N5 (514) e N4 (55) | [`JLPT-Vocabulary-Rikai.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary-Rikai.apkg) |
 | **Total** | **5.830** | | |
 
-Os links **baixar** iniciam o download direto do arquivo da versão mais recente. Para ver todos os arquivos e as notas da versão, [abrir a página da Release mais recente](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest). Para organização dos subdecks e instruções de importação, [abrir o catálogo de baralhos](anki/README.md).
+Clicar no nome de um arquivo `.apkg` inicia o download direto da versão mais recente. Os links **abrir** levam a páginas: para ver todos os arquivos e as notas da versão, [abrir a página da Release mais recente](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest); para organização dos subdecks e instruções de importação, [abrir o catálogo de baralhos](anki/README.md).
 
 ## Apostilas de gramática
 
