@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## Não publicado
+
+- Reorganização das 37 apostilas de gramática JLPT N4 em `gramatica/N4/light/` (leitura clara / impressão) e `gramatica/N4/dark/` (leitura noturna).
+- Adição das 37 apostilas em modo escuro (`Dia-01.pdf` a `Dia-37.pdf`), com texto selecionável e preservação do layout vetorial e do furigana.
+- Atualização dos links internos no `README.md` e no cronograma N4, além da inclusão do índice em `gramatica/N4/README.md`.
+
 ## v2.1.0 — 2026-12-20
 
 - Compreensão Auditiva em duas fases: 6 cartões por dia útil (30 por semana) enquanto o Vocabulário Sistemático — N4 Tango estiver ativo (semanas 01 a 29) e 11 por dia útil (55 por semana) a partir da semana 30, até a semana 41.
