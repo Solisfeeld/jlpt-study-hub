@@ -2,9 +2,11 @@
 
 ## Não publicado
 
+- Inclusão dos 37 arquivos-fonte HTML padronizados das apostilas de gramática JLPT N4 (`Dia-01.html` a `Dia-37.html`) em `gramatica/N4/html/`.
+- Correção da ordem das opções no 1º exercício (preenchimento de lacunas) das 37 apostilas N4, com embaralhamento completo (sem opções na mesma posição do gabarito) e regeneração dos PDFs em `gramatica/N4/light/` e `gramatica/N4/dark/`.
 - Reorganização das 37 apostilas de gramática JLPT N4 em `gramatica/N4/light/` (leitura clara / impressão) e `gramatica/N4/dark/` (leitura noturna).
 - Adição das 37 apostilas em modo escuro (`Dia-01.pdf` a `Dia-37.pdf`), com texto selecionável e preservação do layout vetorial e do furigana.
-- Atualização dos links internos no `README.md` e no cronograma N4, além da inclusão do índice em `gramatica/N4/README.md`.
+- Atualização dos links internos no `README.md`, no cronograma N4 e em `gramatica/N4/README.md` (incluindo o índice das versões Light, Dark e arquivos-fonte HTML).
 
 ## v2.1.0 — 2026-12-20
 

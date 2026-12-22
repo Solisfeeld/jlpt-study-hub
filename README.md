@@ -18,8 +18,8 @@ Clicar no nome de um arquivo `.apkg` inicia o download direto da versão mais re
 ## Apostilas de gramática
 
 - [Gramática JLPT N4 — 37 PDFs](gramatica/N4/): 185 pontos gramaticais, organizados na sequência do [Bunpro N4 Grammar](https://bunpro.jp/decks/m7omkx/bunpro-n4-grammar).
-- Versões disponíveis: [Light](gramatica/N4/light/) (impressão e leitura clara) e [Dark](gramatica/N4/dark/) (leitura noturna em tela).
-- Explicações em português, estruturas, exemplos com furigana e exercícios com gabarito.
+- Versões disponíveis: [Light](gramatica/N4/light/) (impressão e leitura clara), [Dark](gramatica/N4/dark/) (leitura noturna em tela) e arquivos-fonte em [HTML](gramatica/N4/html/).
+- Explicações em português, estruturas, exemplos com furigana e exercícios com gabarito (opções do 1º exercício embaralhadas para não antecipar a ordem das respostas).
 - Cinco pontos por dia. Material independente, não oficial.
 
 ## Planejamento
