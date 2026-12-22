@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい29か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.75;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.38;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.46;
+      margin-bottom: 5px;
+    }
+
+    .body-text p {
+      margin-bottom: 4.5px;
+    }
+
+    .sub-heading {
+      font-size: 9.2pt;
+      font-weight: 700;
+      margin-top: 7px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9pt;
+      margin-bottom: 4px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 3px 0 7px 6mm;
+      font-size: 9.1pt;
+    }
+
+    .drill-table td {
+      padding: 1.5px 6px 1.5px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 4px 0 9px 0;
+      font-size: 8.6pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .clean-table.compact th,
+    .clean-table.compact td {
+      padding: 3px 7px;
+      font-size: 8.3pt;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+
+    .ex-table td {
+      padding: 2.8px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 1.8;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9pt;
+      line-height: 1.42;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.48;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.4;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (～はずだ) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 8）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">29</span>か　<ruby>彼<rt>かれ</rt></ruby>は もう <ruby>着<rt>つ</rt></ruby>いて いる はずです
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col"><ruby>彼<rt>かれ</rt></ruby>は もう <ruby>着<rt>つ</rt></ruby>いて いる <span class="hl-bold">はずです</span>。</td>
+          <td class="use-col">・Utiliza-se para expressar uma expectativa baseada em informações ou lógica.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>行<rt>い</rt></ruby>く<span class="hl-bold">かどうか</span> <ruby>分<rt>わ</rt></ruby>かりません。</td>
+          <td class="use-col">・Utiliza-se para incluir uma pergunta de “sim ou não” em outra frase.</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この ボタンを <ruby>押<rt>お</rt></ruby>す<span class="hl-bold">と</span> ドアが <ruby>開<rt>あ</rt></ruby>きます。</td>
+          <td class="use-col">・Utiliza-se para descrever uma consequência automática ou habitual.</td>
+        </tr>
+        <tr>
+          <td class="jp-col">もう <ruby>帰<rt>かえ</rt></ruby>ら<span class="hl-bold">ないと いけません</span>。</td>
+          <td class="use-col">・Utiliza-se para expressar necessidade na conversa (“preciso fazer”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">そんな ことが ある <span class="hl-bold">はずが ない</span>。</td>
+          <td class="use-col">・Utiliza-se para descartar fortemente uma possibilidade (“não é possível”).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp"><ruby>彼<rt>かれ</rt></ruby>は もう <ruby>着<rt>つ</rt></ruby>いて いる はずです。</span> Ele já deve ter chegado.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos dizer que algo <strong>deve ser verdade</strong> com base em informações prévias ou raciocínio lógico (“ele já deve ter chegado”, “a loja já deve estar aberta”), usamos “<span class="jp">～はずだ</span>” (polida: “<span class="jp">～はずです</span>”). Atenção: diferente do “dever” em português, “<span class="jp">～はずだ</span>” <strong>não indica obrigação</strong>!<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Como ligar antes de “<span class="jp">はずだ</span>”</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">Verbo / I-adj.：ついて いる</td>
+        <td class="c-plus">＋はずです</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">ついて いる <span class="hl">はずです</span></td>
+        <td class="c-pt">já deve ter chegado</td>
+      </tr>
+      <tr>
+        <td class="c-base">NA-adj.：しずか</td>
+        <td class="c-plus">＋なはずだ</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">しずか<span class="hl">な はずだ</span></td>
+        <td class="c-pt">deve ser silencioso</td>
+      </tr>
+      <tr>
+        <td class="c-base">Substantivo：やすみ</td>
+        <td class="c-plus">＋のはずだ</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">やすみ<span class="hl">の はずだ</span></td>
+        <td class="c-pt">deve ser dia de folga</td>
+      </tr>
+    </table>
+
+    <table class="clean-table compact">
+      <thead>
+        <tr>
+          <th style="width: 34%;">Forma</th>
+          <th style="width: 32%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado</td>
+          <td class="jp"><span class="hl">はずだ</span></td>
+          <td class="jp"><span class="hl">はずです</span></td>
+        </tr>
+        <tr>
+          <td>Passado</td>
+          <td class="jp"><span class="hl">はずだった</span></td>
+          <td class="jp"><span class="hl">はずでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>彼<rt>かれ</rt></ruby>は もう <ruby>着<rt>つ</rt></ruby>いて いる <span class="hl">はずです</span>。</td>
+        <td class="ex-pt">Ele já deve ter chegado.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みの <span class="hl">はずだ</span>。</td>
+        <td class="ex-pt">Pelas informações que tenho, amanhã é dia de folga.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>店<rt>みせ</rt></ruby>は もう <ruby>開<rt>あ</rt></ruby>いて いる <span class="hl">はずです</span>。</td>
+        <td class="ex-pt">A loja já deve estar aberta.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>No passado (“<span class="jp">はずだった / はずでした</span>”), indica uma expectativa anterior que pode não ter se confirmado (“era para ter chegado...”).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (～かどうか) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp"><ruby>行<rt>い</rt></ruby>くかどうか <ruby>分<rt>わ</rt></ruby>かりません。</span>
+      <span class="sec-pt">Não sei se vou ou não.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos encaixar uma <strong>pergunta de “sim ou não”</strong> dentro de outra frase (“não sei <em>se</em> vou ou não”, “vou verificar <em>se</em> é verdade”, “não sei <em>se</em> poderei ir amanhã”), colocamos a oração na forma simples seguida de “<span class="jp">かどうか</span>”.
+      </p>
+      <p>
+        Atenção: com <strong>substantivos e NA-adjetivos no afirmativo não passado</strong>, <strong>retire o “<span class="jp">だ</span>”</strong> antes de “<span class="jp">かどうか</span>” (<span class="jp"><ruby>本当<rt>ほんとう</rt></ruby>かどうか</span>, <span class="jp"><ruby>静<rt>しず</rt></ruby>かかどうか</span>).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Pergunta direta → Pergunta dentro da frase</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Pergunta de partida</th>
+          <th style="width: 36%;">Dentro da oração</th>
+          <th style="width: 28%;">Sentido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">いきますか。</td>
+          <td class="jp">いく<span class="hl">かどうか</span></td>
+          <td>se vai ou não</td>
+        </tr>
+        <tr>
+          <td class="jp">ほんとうですか。</td>
+          <td class="jp">ほんとう<span class="hl">かどうか</span></td>
+          <td>se é verdade ou não</td>
+        </tr>
+        <tr>
+          <td class="jp">しずかですか。</td>
+          <td class="jp">しずか<span class="hl">かどうか</span></td>
+          <td>se é silencioso ou não</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>行<rt>い</rt></ruby>く<span class="hl">かどうか</span> <ruby>分<rt>わ</rt></ruby>かりません。</td>
+        <td class="ex-pt">Não sei se vou ou não.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>本当<rt>ほんとう</rt></ruby><span class="hl">かどうか</span> <ruby>確<rt>たし</rt></ruby>かめます。</td>
+        <td class="ex-pt">Vou verificar se é verdade.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>明日<rt>あした</rt></ruby> <ruby>行<rt>い</rt></ruby>ける<span class="hl">かどうか</span> <ruby>分<rt>わ</rt></ruby>かりません。</td>
+        <td class="ex-pt">Não sei se poderei ir amanhã.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>“<span class="jp">かどうか</span>” serve apenas para perguntas de “sim ou não”. Quando a pergunta interna contém palavras como “<span class="jp"><ruby>誰<rt>だれ</rt></ruby></span>” (quem), “<span class="jp">いつ</span>” (quando) ou “<span class="jp">どこ</span>” (onde), usa-se apenas “<span class="jp">か</span>” sozinho (veremos no Dia 36).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (～と - consequencia habitual) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp">この ボタンを <ruby>押<rt>お</rt></ruby>すと ドアが <ruby>開<rt>あ</rt></ruby>きます。</span>
+      <span class="sec-pt">Ao apertar este botão, a porta abre.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Entre os condicionais japoneses, “<span class="jp">～と</span>” é usado para descrever um <strong>resultado natural, automático ou inevitável</strong> (“ao apertar este botão, a porta abre”, “quando chega a primavera, fica mais quente”, “quando chega a primavera, as flores desabrocham”). Também é muito usado para dar direções e para relatar uma descoberta após fazer algo.
+      </p>
+      <p>
+        <strong>Regra importante:</strong> não se usam pedidos, ordens ou convites (“<span class="jp">～て ください</span>”, “<span class="jp">～ましょう</span>”) depois de “<span class="jp">～と</span>”! Para pedir algo que depende de uma condição, prefira “<span class="jp">～たら</span>” (Dia 27).<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Forma simples não passada ＋ と</div>
+    <div class="sub-rule">Com substantivos e NA-adjetivos na afirmativa, mantém-se “<span class="jp">だ</span>” antes de “<span class="jp">と</span>”:</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">ボタンを <ruby>押<rt>お</rt></ruby>す</td>
+        <td class="c-plus">＋と</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">ボタンを <ruby>押<rt>お</rt></ruby>す<span class="hl">と</span></td>
+        <td class="c-pt">ao apertar o botão</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>春<rt>はる</rt></ruby>に なる</td>
+        <td class="c-plus">＋と</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>春<rt>はる</rt></ruby>に なる<span class="hl">と</span></td>
+        <td class="c-pt">quando chega a primavera</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>休<rt>やす</rt></ruby>みだ</td>
+        <td class="c-plus">＋と</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>休<rt>やす</rt></ruby>みだ<span class="hl">と</span></td>
+        <td class="c-pt">quando é folga</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この ボタンを <ruby>押<rt>お</rt></ruby>す<span class="hl">と</span> ドアが <ruby>開<rt>あ</rt></ruby>きます。</td>
+        <td class="ex-pt">Ao apertar este botão, a porta abre.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>春<rt>はる</rt></ruby>に なる<span class="hl">と</span> <ruby>暖<rt>あたた</rt></ruby>かく なります。</td>
+        <td class="ex-pt">Quando chega a primavera, fica mais quente.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>春<rt>はる</rt></ruby>に なる<span class="hl">と</span> <ruby>花<rt>はな</rt></ruby>が <ruby>咲<rt>さ</rt></ruby>きます。</td>
+        <td class="ex-pt">Quando chega a primavera, as flores desabrocham.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Para um pedido dependente de condição, use “<span class="jp">～たら</span>” (como em “<span class="jp">もし <ruby>時間<rt>じかん</rt></ruby>が あったら、<ruby>来<rt>き</rt></ruby>て ください</span>”, no Dia 30 com “<span class="jp">もし</span>”). (Apoio: Rikai Básico 2, lição 04.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (～ないと) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp">もう <ruby>帰<rt>かえ</rt></ruby>らないと いけません。</span>
+      <span class="sec-pt">Já preciso voltar.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Para expressar na conversa que <strong>é preciso fazer algo</strong> porque não fazê-lo traria um problema (“já preciso voltar”, “amanhã preciso acordar cedo”, “já preciso dormir”), usamos o verbo na <strong>forma <span class="jp">ない</span></strong> seguida de “<span class="jp">と いけない</span>” (polida: “<span class="jp">と いけません</span>”) ou “<span class="jp">と だめだ</span>”.
+      </p>
+      <p>
+        Na fala do dia a dia, quando a necessidade já está clara, “<span class="jp">いけない</span>” é omitido com enorme frequência e a frase termina diretamente em “<span class="jp">～ないと。</span>”!<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Compare: Abreviada × Simples completa × Polida</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Abreviada (fala)</th>
+          <th style="width: 34%;">Simples completa</th>
+          <th style="width: 38%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">かえら<span class="hl">ないと</span></td>
+          <td class="jp">かえら<span class="hl">ないといけない</span></td>
+          <td class="jp">かえら<span class="hl">ないといけません</span></td>
+        </tr>
+        <tr>
+          <td class="jp">ね<span class="hl">ないと</span></td>
+          <td class="jp">ね<span class="hl">ないといけない</span></td>
+          <td class="jp">ね<span class="hl">ないといけません</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">もう <ruby>帰<rt>かえ</rt></ruby>ら<span class="hl">ないと いけません</span>。</td>
+        <td class="ex-pt">Já preciso voltar.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>明日<rt>あした</rt></ruby>は <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>き<span class="hl">ないと</span>。</td>
+        <td class="ex-pt">Amanhã preciso acordar cedo.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">もう <ruby>寝<rt>ね</rt></ruby><span class="hl">ないと</span>。</td>
+        <td class="ex-pt">Já preciso dormir.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>Em “<span class="jp"><ruby>帰<rt>かえ</rt></ruby>らないと。</span>” (fim de frase), a ação necessária é voltar (“preciso voltar”). Se outra oração vier logo depois (ex.: <span class="jp"><ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>らないと、<ruby>母<rt>はは</rt></ruby>が <ruby>心配<rt>しんぱい</rt></ruby>します</span>), verifique que o sentido é condicional (“se não voltar cedo...”).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (～はずがない) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp">そんな ことが ある はずが ない。</span>
+      <span class="sec-pt">Não é possível que isso aconteça.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Se “<span class="jp">～はずだ</span>” (item 1) expressa uma expectativa positiva baseada na lógica, “<span class="jp">～はずが ない</span>” (polida: “<span class="jp">～はずが ありません</span>”) faz o oposto extremo: <strong>descarta totalmente uma possibilidade</strong> com base no que se sabe (“não é possível que isso aconteça”, “não faz sentido que ele não saiba”, “não é possível que seja tão barato”).
+      </p>
+      <p>
+        A ligação é idêntica à de “<span class="jp">～はずだ</span>”: verbo/I-adjetivo direto, NA-adjetivo com “<span class="jp">な</span>” e substantivo com “<span class="jp">の</span>”.<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Compare os três graus de expectativa com “<span class="jp">はず</span>”</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Expectativa</th>
+          <th style="width: 64%;">Interpretação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">くるはずだ</td>
+          <td>deve vir (expectativa fundamentada)</td>
+        </tr>
+        <tr>
+          <td class="jp">こないはずだ</td>
+          <td>provavelmente não virá (expectativa de que não vem)</td>
+        </tr>
+        <tr>
+          <td class="jp">くる<span class="hl">はずがない</span></td>
+          <td>não há como vir / impossível que venha (rejeição forte)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">そんな ことが ある <span class="hl">はずが ない</span>。</td>
+        <td class="ex-pt">Não é possível que isso aconteça.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>彼<rt>かれ</rt></ruby>が <ruby>知<rt>し</rt></ruby>らない <span class="hl">はずが ありません</span>。</td>
+        <td class="ex-pt">Não faz sentido que ele não saiba.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">こんなに <ruby>安<rt>やす</rt></ruby>い <span class="hl">はずが ありません</span>。</td>
+        <td class="ex-pt">Não é possível que seja tão barato.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>É um julgamento forte baseado no raciocínio (não necessariamente prova definitiva). Compare com “<span class="jp">かもしれない</span>” (Dia 12), que mantém uma possibilidade em aberto (“talvez...”).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">と</span>”, “<span class="jp">はず</span>”, “<span class="jp">かどうか</span>”, “<span class="jp">はずが ありません</span>” ou “<span class="jp">ないと</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      この <ruby>道<rt>みち</rt></ruby>を まっすぐ <ruby>行<rt>い</rt></ruby>く（　　　　）、<ruby>右<rt>みぎ</rt></ruby>に <ruby>新<rt>あたら</rt></ruby>しい カフェが あります。もう <ruby>十時<rt>じゅうじ</rt></ruby>ですから、<ruby>店<rt>みせ</rt></ruby>は <ruby>開<rt>あ</rt></ruby>いて いる（　　　　）です。でも、<ruby>今日<rt>きょう</rt></ruby> <ruby>席<rt>せき</rt></ruby>が ある（　　　　） <ruby>分<rt>わ</rt></ruby>かりません。こんな いい <ruby>店<rt>みせ</rt></ruby>が <ruby>人気<rt>にんき</rt></ruby>が ない（　　　　）。もうすぐ <ruby>時間<rt>じかん</rt></ruby>だから、<ruby>早<rt>はや</rt></ruby>く <ruby>出<rt>で</rt></ruby>かけ（　　　　）。
+    </div>
+
+    <div class="prompt-line">
+      ❏ Complete ou transforme conforme a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>明日<rt>あした</rt></ruby>は <ruby>休<rt>やす</rt></ruby>み（　　） はずだ。 <span class="hint-pt">(amanhã deve ser dia de folga)</span><br>
+      ② <ruby>行<rt>い</rt></ruby>く（　　　　） <ruby>分<rt>わ</rt></ruby>からない。 <span class="hint-pt">(não sei se vou ou não)</span><br>
+      ③ <ruby>帰<rt>かえ</rt></ruby>る <span class="hint-pt">(obrigação casual - forma abreviada com と)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① <ruby>明日<rt>あした</rt></ruby>は <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きないと。
+      <div class="write-line"></div>
+      ② こんなに <ruby>安<rt>やす</rt></ruby>い はずが ありません。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. と、はず、かどうか、はずが ありません、ないと　／　2. ① の　② かどうか　③ <ruby>帰<rt>かえ</rt></ruby>らないと　／　3. ① Amanhã preciso acordar cedo.　② Não é possível que seja tão barato.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, repare na diferença entre as duas estruturas com “<span class="jp">はず</span>”: “<ruby>開<rt>あ</rt></ruby>いて いる はずです” (expectativa lógica de que está aberta) e “<ruby>人気<rt>にんき</rt></ruby>が ない はずが ありません” (rejeição forte: é impossível não ser popular).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 29 (6/6)</div>
+</section>
+
+</body>
+</html>

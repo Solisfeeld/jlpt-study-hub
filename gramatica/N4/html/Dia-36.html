@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい36か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5.5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.78;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .body-text p {
+      margin-bottom: 5px;
+    }
+
+    .sub-heading {
+      font-size: 9.3pt;
+      font-weight: 700;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9.1pt;
+      margin-bottom: 5px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 4px 0 8px 6mm;
+      font-size: 9.2pt;
+    }
+
+    .drill-table td {
+      padding: 2px 6px 2px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 38mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.7pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 7px;
+    }
+
+    .ex-table td {
+      padding: 3px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.82;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9.1pt;
+      line-height: 1.44;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (～でも～でも) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 10）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">36</span>か　どこで <ruby>買<rt>か</rt></ruby>ったか <ruby>覚<rt>おぼ</rt></ruby>えて いますか
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col">バス<span class="hl-bold">でも</span> <ruby>電車<rt>でんしゃ</rt></ruby><span class="hl-bold">でも</span> <ruby>行<rt>い</rt></ruby>けます。</td>
+          <td class="use-col">・Utiliza-se para apresentar duas opções equivalentes (“tanto faz”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>い。<span class="hl-bold">それに</span>、おいしい。</td>
+          <td class="use-col">・Utiliza-se no início da frase para somar uma informação (“além disso”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>った。<span class="hl-bold">それで</span>、<ruby>試合<rt>しあい</rt></ruby>は <ruby>中止<rt>ちゅうし</rt></ruby>に なった。</td>
+          <td class="use-col">・Utiliza-se para ligar uma causa ao seu resultado (“por isso / então”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">どこで <ruby>買<rt>か</rt></ruby>った<span class="hl-bold">か</span> <ruby>覚<rt>おぼ</rt></ruby>えて いますか。</td>
+          <td class="use-col">・Utiliza-se para inserir uma pergunta com interrogativo em outra frase.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>って いる。<span class="hl-bold">それでも</span> <ruby>行<rt>い</rt></ruby>きます。</td>
+          <td class="use-col">・Utiliza-se para indicar um resultado apesar da dificuldade (“mesmo assim”).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp">バスでも <ruby>電車<rt>でんしゃ</rt></ruby>でも <ruby>行<rt>い</rt></ruby>けます。</span> Posso ir tanto de ônibus quanto de trem.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Para mostrar que <strong>duas alternativas são equivalentes</strong> e levam ao mesmo resultado (“tanto faz ônibus ou trem”, “pode ser hoje ou amanhã, tanto faz”), usamos “<span class="jp">A でも B でも</span>” com substantivos e NA-adjetivos. Com I-adjetivos, troca-se o “<span class="jp">い</span>” final de cada um por “<span class="jp">くても</span>” (<span class="jp">やすくても たかくても</span> = seja barato ou caro).<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① A でも B でも（I-adjetivos: A くても B くても）</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">バス ／ <ruby>電車<rt>でんしゃ</rt></ruby></td>
+        <td class="c-plus">＋でも</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">バス<span class="hl">でも</span> <ruby>電車<rt>でんしゃ</rt></ruby><span class="hl">でも</span></td>
+        <td class="c-pt">tanto de ônibus quanto de trem</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>今日<rt>きょう</rt></ruby> ／ <ruby>明日<rt>あした</rt></ruby></td>
+        <td class="c-plus">＋でも</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>今日<rt>きょう</rt></ruby><span class="hl">でも</span> <ruby>明日<rt>あした</rt></ruby><span class="hl">でも</span></td>
+        <td class="c-pt">seja hoje ou amanhã</td>
+      </tr>
+      <tr>
+        <td class="c-base">やす<span class="cut">い</span> ／ たか<span class="cut">い</span></td>
+        <td class="c-plus">＋くても</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">やす<span class="hl">くても</span> たか<span class="hl">くても</span></td>
+        <td class="c-pt">seja barato ou caro</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">バス<span class="hl">でも</span> <ruby>電車<rt>でんしゃ</rt></ruby><span class="hl">でも</span> <ruby>行<rt>い</rt></ruby>けます。</td>
+        <td class="ex-pt">Posso ir tanto de ônibus quanto de trem.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>今日<rt>きょう</rt></ruby><span class="hl">でも</span> <ruby>明日<rt>あした</rt></ruby><span class="hl">でも</span> いいです。</td>
+        <td class="ex-pt">Pode ser hoje ou amanhã, tanto faz.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">コーヒー<span class="hl">でも</span> <ruby>紅茶<rt>こうちゃ</rt></ruby><span class="hl">でも</span> いいです。</td>
+        <td class="ex-pt">Para mim, tanto faz café ou chá preto.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>Se o verbo no final for negativo, pode-se excluir as duas alternativas (ex.: <span class="jp"><ruby>今日<rt>きょう</rt></ruby>でも <ruby>明日<rt>あした</rt></ruby>でも <ruby>行<rt>い</rt></ruby>けません</span> - não posso ir nem hoje nem amanhã).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (それに) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp">この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>い。それに、おいしい。</span>
+      <span class="sec-pt">O estabelecimento tem preços baixos. Além disso, a comida é gostosa.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Nos pontos 2, 3 e 5 de hoje, vamos dominar o trio de conectores “<span class="jp">それに</span>”, “<span class="jp">それで</span>” e “<span class="jp">それでも</span>”. O primeiro, “<span class="jp">それに</span>”, vem no início da segunda frase com sentido de <strong>“além disso”</strong>: serve para somar outra informação ou qualidade na <strong>mesma direção</strong> da primeira (elogio ＋ elogio, ou defeito ＋ defeito).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Frase 1. それに、Frase 2.</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>安<rt>やす</rt></ruby>い。</td>
+        <td class="c-plus">＋それに、おいしい</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>安<rt>やす</rt></ruby>い。<span class="hl">それに</span>、おいしい</td>
+        <td class="c-pt">é barato; além disso, gostoso</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>駅<rt>えき</rt></ruby>に <ruby>近<rt>ちか</rt></ruby>い。</td>
+        <td class="c-plus">＋それに、<ruby>静<rt>しず</rt></ruby>かです</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>駅<rt>えき</rt></ruby>に <ruby>近<rt>ちか</rt></ruby>い。<span class="hl">それに</span>、<ruby>静<rt>しず</rt></ruby>かです</td>
+        <td class="c-pt">perto da estação; além disso, tranquilo</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Visão geral do trio de conectores de hoje</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Conector</th>
+          <th style="width: 34%;">Relação</th>
+          <th style="width: 42%;">Em português</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp"><span class="hl">それに</span> (item 2)</td>
+          <td>Acréscimo (mesma direção)</td>
+          <td><strong>além disso</strong></td>
+        </tr>
+        <tr>
+          <td class="jp">それで (item 3)</td>
+          <td>Causa → Resultado</td>
+          <td>por isso / e então</td>
+        </tr>
+        <tr>
+          <td class="jp">それでも (item 5)</td>
+          <td>Contraste / Oposição</td>
+          <td>mesmo assim / ainda assim</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この <ruby>店<rt>みせ</rt></ruby>は <ruby>安<rt>やす</rt></ruby>い。<span class="hl">それに</span>、おいしい。</td>
+        <td class="ex-pt">O estabelecimento tem preços baixos. Além disso, a comida é gostosa.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>駅<rt>えき</rt></ruby>に <ruby>近<rt>ちか</rt></ruby>い。<span class="hl">それに</span>、<ruby>静<rt>しず</rt></ruby>かです。</td>
+        <td class="ex-pt">É perto da estação. Além disso, é tranquilo.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>本<rt>ほん</rt></ruby>は <ruby>安<rt>やす</rt></ruby>いです。<span class="hl">それに</span>、<ruby>読<rt>よ</rt></ruby>みやすいです。</td>
+        <td class="ex-pt">Este livro é barato. Além disso, é fácil de ler.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>Repare que “<span class="jp">それに</span>” soma dois pontos com o mesmo valor na argumentação (como “barato + fácil de ler”). Se a segunda frase trouxer um ponto contrário, não se usa “<span class="jp">それに</span>”.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (それで) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>った。それで、<ruby>試合<rt>しあい</rt></ruby>は <ruby>中止<rt>ちゅうし</rt></ruby>に なった。</span>
+      <span class="sec-pt">Choveu. Por isso, a partida foi cancelada.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        O segundo conector do trio, “<span class="jp">それで</span>”, liga diretamente uma causa ao seu <strong>resultado ou consequência</strong> (“choveu → <em>por isso</em>, a partida foi cancelada”; “o trem atrasou → <em>por isso</em>, cheguei atrasado”).
+      </p>
+      <p>
+        Em narrativas ou conversas, “<span class="jp">それで</span>” também introduz o acontecimento seguinte e, em uma pergunta, pede que a outra pessoa continue a história (“<strong>E então</strong>, o que aconteceu?”).<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Os dois usos principais de “<span class="jp">それで</span>”</div>
+    <ul class="dot-list">
+      <li>・<strong>Resultado de um fato (“por isso”):</strong> <span class="jp"><ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れました。<span class="hl">それで</span>、<ruby>遅刻<rt>ちこく</rt></ruby>しました。</span></li>
+      <li>・<strong>Pedir continuação (“e então?”):</strong> <span class="jp"><span class="hl">それで</span>、どう なりましたか。</span></li>
+    </ul>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>った。<span class="hl">それで</span>、<ruby>試合<rt>しあい</rt></ruby>は <ruby>中止<rt>ちゅうし</rt></ruby>に なった。</td>
+        <td class="ex-pt">Choveu. Por isso, a partida foi cancelada.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><span class="hl">それで</span>、どう なりましたか。</td>
+        <td class="ex-pt">E então, o que aconteceu?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>電車<rt>でんしゃ</rt></ruby>が <ruby>遅<rt>おく</rt></ruby>れました。<span class="hl">それで</span>、<ruby>遅刻<rt>ちこく</rt></ruby>しました。</td>
+        <td class="ex-pt">O trem atrasou. Por isso, cheguei atrasado.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Diferente de “<span class="jp">だから</span>” (que também significa “por isso”), “<span class="jp">それで</span>” apresenta naturalmente um resultado factual ou o próximo passo de um relato, evitando ordens diretas logo depois.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (Pergunta + か) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp">どこで <ruby>買<rt>か</rt></ruby>ったか <ruby>覚<rt>おぼ</rt></ruby>えて いますか。</span>
+      <span class="sec-pt">Você se lembra de onde comprou?</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos <strong>inserir uma pergunta com palavra interrogativa</strong> (“onde”, “a que horas”, “quem”, “o quê”, “por quê”) dentro de outra frase (“você se lembra de <em>onde comprou</em>?”, “não sei <em>a que horas virá</em>”, “você sabe <em>quem vem</em>?”), colocamos a pergunta na <strong>forma simples ＋ “<span class="jp">か</span>”</strong> antes da oração principal.
+      </p>
+      <p>
+        Atenção: antes do “<span class="jp">か</span>” interno, <strong>omite-se “<span class="jp">だ</span>”</strong> de substantivos e NA-adjetivos no afirmativo não passado (<span class="jp"><ruby>誰<rt>だれ</rt></ruby>が <ruby>先生<rt>せんせい</rt></ruby>か <ruby>分<rt>わ</rt></ruby>かりません</span>). A polidez fica apenas no fim da frase inteira!<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Pergunta direta → Pergunta dentro da frase</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 38%;">Pergunta direta</th>
+          <th style="width: 34%;">Dentro da frase</th>
+          <th style="width: 28%;">Sentido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">どこで かいましたか。</td>
+          <td class="jp">どこで かった<span class="hl">か</span></td>
+          <td>onde comprou</td>
+        </tr>
+        <tr>
+          <td class="jp">なんじに きますか。</td>
+          <td class="jp">なんじに くる<span class="hl">か</span></td>
+          <td>a que horas virá</td>
+        </tr>
+        <tr>
+          <td class="jp">だれが きますか。</td>
+          <td class="jp">だれが くる<span class="hl">か</span></td>
+          <td>quem vem</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">どこで <ruby>買<rt>か</rt></ruby>った<span class="hl">か</span> <ruby>覚<rt>おぼ</rt></ruby>えて いますか。</td>
+        <td class="ex-pt">Você se lembra de onde comprou?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>何時<rt>なんじ</rt></ruby>に <ruby>来<rt>く</rt></ruby>る<span class="hl">か</span> <ruby>分<rt>わ</rt></ruby>かりません。</td>
+        <td class="ex-pt">Não sei a que horas virá.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>誰<rt>だれ</rt></ruby>が <ruby>来<rt>く</rt></ruby>る<span class="hl">か</span> <ruby>知<rt>し</rt></ruby>って いますか。</td>
+        <td class="ex-pt">Você sabe quem vem?</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>Compare com o Dia 29: perguntas de “sim ou não” usam “<span class="jp">かどうか</span>” (embora “<span class="jp">か</span>” sozinho também ocorra); já perguntas com palavras interrogativas (<span class="jp">どこ / <ruby>何時<rt>なんじ</rt></ruby> / <ruby>誰<rt>だれ</rt></ruby></span>) usam sempre apenas “<span class="jp">か</span>”. (Apoio: Rikai Básico 2, lição 08.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (それでも) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>って いる。それでも <ruby>行<rt>い</rt></ruby>きます。</span>
+      <span class="sec-pt">Está chovendo. Mesmo assim, vou.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Fechando o trio de conectores de hoje, “<span class="jp">それでも</span>” equivale a <strong>“mesmo assim”</strong> ou <strong>“ainda assim”</strong>: vem antes de uma decisão ou resultado que <strong>acontece apesar da dificuldade anterior</strong> (“está chovendo → <em>mesmo assim</em>, vou”; “é difícil → <em>ainda assim</em>, não desisto”; “estou cansado → <em>mesmo assim</em>, vou estudar”).
+      </p>
+      <p>
+        Enquanto “<span class="jp">それで</span>” (item 3) traz uma consequência esperada da situação, “<span class="jp">それでも</span>” mostra oposição / persistência contra o obstáculo.<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Revisão rápida do trio: <span class="jp">それに</span> × <span class="jp">それで</span> × <span class="jp">それでも</span></div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Conector</th>
+          <th style="width: 30%;">Sentido</th>
+          <th style="width: 46%;">Exemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">それに</td>
+          <td>além disso (soma)</td>
+          <td class="jp"><ruby>安<rt>やす</rt></ruby>い。それに、おいしい。</td>
+        </tr>
+        <tr>
+          <td class="jp">それで</td>
+          <td>por isso (consequência)</td>
+          <td class="jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>った。それで、<ruby>中止<rt>ちゅうし</rt></ruby>に なった。</td>
+        </tr>
+        <tr>
+          <td class="jp"><span class="hl">それでも</span></td>
+          <td><strong>mesmo assim</strong> (oposição)</td>
+          <td class="jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>って いる。<span class="hl">それでも</span> <ruby>行<rt>い</rt></ruby>きます。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>って いる。<span class="hl">それでも</span> <ruby>行<rt>い</rt></ruby>きます。</td>
+        <td class="ex-pt">Está chovendo. Mesmo assim, vou.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>難<rt>むずか</rt></ruby>しい。<span class="hl">それでも</span> <ruby>諦<rt>あきら</rt></ruby>めない。</td>
+        <td class="ex-pt">É difícil. Ainda assim, não desisto.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>疲<rt>つか</rt></ruby>れて います。<span class="hl">それでも</span> <ruby>勉強<rt>べんきょう</rt></ruby>します。</td>
+        <td class="ex-pt">Estou cansado. Mesmo assim, vou estudar.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>Dica para memorizar: “<span class="jp">それ</span>” (isso) ＋ “<span class="jp">でも</span>” (mesmo que - Dia 21) = literalmente “mesmo com isso / mesmo assim”.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">でも</span>”, “<span class="jp">それに</span>”, “<span class="jp">それでも</span>”, “<span class="jp">か</span>” ou “<span class="jp">それで</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      その <ruby>美術館<rt>びじゅつかん</rt></ruby>へは バスでも <ruby>電車<rt>でんしゃ</rt></ruby>（　　　　） <ruby>行<rt>い</rt></ruby>けます。<ruby>駅<rt>えき</rt></ruby>から <ruby>近<rt>ちか</rt></ruby>いです。（　　　　）、<ruby>中<rt>なか</rt></ruby>が とても きれいです。<ruby>昨日<rt>きのう</rt></ruby>は <ruby>雨<rt>あめ</rt></ruby>が <ruby>強<rt>つよ</rt></ruby>かったです。（　　　　）、<ruby>友達<rt>ともだち</rt></ruby>と <ruby>行<rt>い</rt></ruby>きました。<ruby>入口<rt>いりぐち</rt></ruby>が どこに ある（　　　　） <ruby>分<rt>わ</rt></ruby>かりませんでした。（　　　　）、<ruby>駅員<rt>えきいん</rt></ruby>さんに <ruby>聞<rt>き</rt></ruby>きました。
+    </div>
+
+    <div class="prompt-line">
+      ❏ Complete as lacunas abaixo seguindo a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① バスでも <ruby>電車<rt>でんしゃ</rt></ruby>（　　） いい。 <span class="hint-pt">(qualquer um dos dois serve)</span><br>
+      ② <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>った。（　　　）、<ruby>試合<rt>しあい</rt></ruby>は <ruby>中止<rt>ちゅうし</rt></ruby>に なった。 <span class="hint-pt">(indique a consequência)</span><br>
+      ③ どこで <ruby>買<rt>か</rt></ruby>った（　　） <ruby>覚<rt>おぼ</rt></ruby>えて いる。 <span class="hint-pt">(lembro onde comprei)</span>
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① <ruby>駅<rt>えき</rt></ruby>に <ruby>近<rt>ちか</rt></ruby>い。それに、<ruby>静<rt>しず</rt></ruby>かです。
+      <div class="write-line"></div>
+      ② <ruby>難<rt>むずか</rt></ruby>しい。それでも <ruby>諦<rt>あきら</rt></ruby>めない。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. でも、それに、それでも、か、それで　／　2. ① でも　② それで　③ か　／　3. ① É perto da estação. Além disso, é tranquilo.　② É difícil. Ainda assim, não desisto.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, repare nos três conectores juntos em ação: “<span class="jp">それに</span>” soma duas qualidades do museu; “<span class="jp">それでも</span>” mostra que foram apesar da chuva; e “<span class="jp">それで</span>” liga não saber a entrada à consequência de perguntar ao funcionário.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 36 (6/6)</div>
+</section>
+
+</body>
+</html>

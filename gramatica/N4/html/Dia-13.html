@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい13か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5.5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.78;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .body-text p {
+      margin-bottom: 5px;
+    }
+
+    .sub-heading {
+      font-size: 9.3pt;
+      font-weight: 700;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9.1pt;
+      margin-bottom: 5px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 4px 0 8px 6mm;
+      font-size: 9.2pt;
+    }
+
+    .drill-table td {
+      padding: 2px 6px 2px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.7pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 7px;
+    }
+
+    .ex-table td {
+      padding: 3px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.82;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9.1pt;
+      line-height: 1.44;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (～く・～に) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 4）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">13</span>か　<ruby>早<rt>はや</rt></ruby>く <ruby>歩<rt>ある</rt></ruby>いて ください
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col"><ruby>早<rt>はや</rt></ruby><span class="hl-bold">く</span> <ruby>歩<rt>ある</rt></ruby>いて ください。</td>
+          <td class="use-col">・Utiliza-se para transformar adjetivos em advérbios (como uma ação é feita).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>高<rt>たか</rt></ruby><span class="hl-bold">くは</span>ないけど、<ruby>安<rt>やす</rt></ruby>くもない。</td>
+          <td class="use-col">・Utiliza-se para ressaltar uma característica em contraste ou fazer ressalva.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>部屋<rt>へや</rt></ruby>を <ruby>静<rt>しず</rt></ruby>か<span class="hl-bold">に します</span>。</td>
+          <td class="use-col">・Utiliza-se quando alguém faz algo ficar de certa maneira (provoca mudança).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>明日<rt>あした</rt></ruby> <ruby>晴<rt>は</rt></ruby>れる<span class="hl-bold">と いい</span>ですね。</td>
+          <td class="use-col">・Utiliza-se para desejar ou torcer para que algo aconteça (“espero que”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>日本語<rt>にほんご</rt></ruby>が <ruby>読<rt>よ</rt></ruby>める<span class="hl-bold">ように なりました</span>。</td>
+          <td class="use-col">・Utiliza-se para indicar uma nova capacidade ou mudança de hábito.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp"><ruby>早<rt>はや</rt></ruby>く <ruby>歩<rt>ある</rt></ruby>いて ください。</span> Ande logo, por favor.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos dizer <strong>como</strong> uma ação é feita (“falar baixinho”, “escrever com cuidado”, “andar rápido / logo”), transformamos o adjetivo em advérbio antes do verbo: nos I-adjetivos trocamos “<span class="jp">い</span>” por “<span class="jp">く</span>”, e nos NA-adjetivos trocamos “<span class="jp">な</span>” por “<span class="jp">に</span>”.<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① I-adjetivo <span class="jp"><span class="cut">い</span>く</span> ／ NA-adjetivo <span class="jp"><span class="cut">な</span>に</span></div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">はや<span class="cut">い</span></td>
+        <td class="c-plus">＋く</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">はや<span class="hl">く</span></td>
+        <td class="c-pt">logo / rápido</td>
+      </tr>
+      <tr>
+        <td class="c-base">いい（exceção）</td>
+        <td class="c-plus"></td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">よく</span></td>
+        <td class="c-pt">bem / com frequência</td>
+      </tr>
+      <tr>
+        <td class="c-base">しずか<span class="cut">な</span></td>
+        <td class="c-plus">＋に</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">しずか<span class="hl">に</span></td>
+        <td class="c-pt">silenciosamente / baixinho</td>
+      </tr>
+      <tr>
+        <td class="c-base">ていねい<span class="cut">な</span></td>
+        <td class="c-plus">＋に</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">ていねい<span class="hl">に</span></td>
+        <td class="c-pt">com cuidado / educadamente</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>早<rt>はや</rt></ruby><span class="hl">く</span> <ruby>歩<rt>ある</rt></ruby>いて ください。</td>
+        <td class="ex-pt">Ande logo, por favor.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>静<rt>しず</rt></ruby>か<span class="hl">に</span> <ruby>話<rt>はな</rt></ruby>して ください。</td>
+        <td class="ex-pt">Fale baixinho, por favor.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>丁寧<rt>ていねい</rt></ruby><span class="hl">に</span> <ruby>書<rt>か</rt></ruby>いて ください。</td>
+        <td class="ex-pt">Escreva com cuidado, por favor.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>No exemplo 1, “<span class="jp"><ruby>早<rt>はや</rt></ruby>く</span>” pede que a pessoa ande logo. Para destacar a velocidade dos passos, usa-se “<span class="jp"><ruby>速<rt>はや</rt></ruby>く <ruby>歩<rt>ある</rt></ruby>く</span>” (andar rápido) - as duas formas se leem “<span class="jp">はやく</span>”. (Apoio: Rikai Básico 2, lição 02.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (～くは) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp"><ruby>高<rt>たか</rt></ruby>くはないけど、<ruby>安<rt>やす</rt></ruby>くもない。</span>
+      <span class="sec-pt">Não é caro, mas também não é barato.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Sabe quando você quer avaliar alguma coisa de jeito equilibrado, <strong>ressaltando uma característica para fazer uma ressalva</strong> (“não chega a ser caro, mas também não é barato”; “é gostoso, sim, mas é caro”)? Para isso, colocamos a partícula de contraste “<span class="jp">は</span>” após a forma “<span class="jp">く</span>” do I-adjetivo!
+      </p>
+      <p>
+        Com “<span class="jp">くはない</span>” (polida: “<span class="jp">くは ありません</span>”), reforçamos o contraste na negativa (“não é propriamente difícil”). Já com “<span class="jp">くはある</span>”, admitimos que a característica existe, geralmente logo antes de apontar um defeito (“é gostoso, <em>sim</em>, mas é caro”).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① I-adjetivo <span class="jp"><span class="cut">い</span>くは</span> ＋ ない ／ ある</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">たか<span class="cut">い</span></td>
+        <td class="c-plus">＋くはない</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">たか<span class="hl">くはない</span></td>
+        <td class="c-pt">não é caro (mas...)</td>
+      </tr>
+      <tr>
+        <td class="c-base">むずかし<span class="cut">い</span></td>
+        <td class="c-plus">＋くはありません</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">むずかし<span class="hl">くはありません</span></td>
+        <td class="c-pt">não é propriamente difícil</td>
+      </tr>
+      <tr>
+        <td class="c-base">おいし<span class="cut">い</span></td>
+        <td class="c-plus">＋くはある</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">おいし<span class="hl">くはある</span></td>
+        <td class="c-pt">é gostoso, sim (mas...)</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Resumo dos dois usos</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">Padrão</th>
+          <th style="width: 34%;">Efeito na frase</th>
+          <th style="width: 36%;">Exemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp"><span class="hl">くはない</span>（くはありません）</td>
+          <td>Negativa suavizada / em contraste</td>
+          <td class="jp"><ruby>難<rt>むずか</rt></ruby>し<span class="hl">くは</span> ありません</td>
+        </tr>
+        <tr>
+          <td class="jp"><span class="hl">くはある</span>（くはあります）</td>
+          <td>Admite a qualidade antes de um “mas”</td>
+          <td class="jp">おいし<span class="hl">くは</span>あるけど、<ruby>高<rt>たか</rt></ruby>いです</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>高<rt>たか</rt></ruby><span class="hl">くは</span>ないけど、<ruby>安<rt>やす</rt></ruby>くもない。</td>
+        <td class="ex-pt">Não é caro, mas também não é barato.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>難<rt>むずか</rt></ruby>し<span class="hl">くは</span> ありません。</td>
+        <td class="ex-pt">Não é propriamente difícil.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">おいし<span class="hl">くは</span>あるけど、<ruby>高<rt>たか</rt></ruby>いです。</td>
+        <td class="ex-pt">É gostoso, sim, mas é caro.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>Aqui, “<span class="jp">は</span>” não cria uma classe gramatical nova: é a própria partícula “<span class="jp">は</span>” marcando contraste logo antes de “<span class="jp">ない</span>” ou “<span class="jp">ある</span>”.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (～にする・～くする) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp"><ruby>部屋<rt>へや</rt></ruby>を <ruby>静<rt>しず</rt></ruby>かに します。</span>
+      <span class="sec-pt">Deixo o quarto silencioso.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        No N5, você aprendeu “<span class="jp">～くなる / ～になる</span>” para dizer que algo mudou (“o quarto ficou silencioso”). Quando queremos destacar que <strong>alguém provocou essa mudança de propósito</strong> (“<em>deixo</em> o quarto silencioso”, “<em>diminuo</em> o volume”, “<em>vou deixar</em> o quarto limpo”), usamos a mesma regra do item 1 trocando “<span class="jp">なる</span>” por “<span class="jp">する</span>”!<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① I-adjetivo <span class="jp"><span class="cut">い</span>くする</span> ／ NA-adjetivo <span class="jp"><span class="cut">な</span>にする</span> ／ Substantivo ＋ <span class="jp">にする</span></div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Tipo</th>
+          <th style="width: 40%;">Exemplo</th>
+          <th style="width: 36%;">Sentido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>I-adjetivo</td>
+          <td class="jp">ちいさ<span class="cut">い</span> → ちいさ<span class="hl">くする</span></td>
+          <td>tornar pequeno / diminuir</td>
+        </tr>
+        <tr>
+          <td>NA-adjetivo</td>
+          <td class="jp">しずか<span class="cut">な</span> → しずか<span class="hl">にする</span></td>
+          <td>tornar silencioso</td>
+        </tr>
+        <tr>
+          <td>Substantivo</td>
+          <td class="jp">ネクタイを バッグ<span class="hl">にする</span></td>
+          <td>transformar uma gravata em bolsa</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">② Conjugação (flexione “<span class="jp">する</span>”, que é irregular)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp">やす<span class="hl">くする</span></td>
+          <td class="jp">やす<span class="hl">くします</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp">やす<span class="hl">くした</span></td>
+          <td class="jp">やす<span class="hl">くしました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp">やす<span class="hl">くしない</span></td>
+          <td class="jp">やす<span class="hl">くしません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp">やす<span class="hl">くしなかった</span></td>
+          <td class="jp">やす<span class="hl">くしませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>部屋<rt>へや</rt></ruby>を <ruby>静<rt>しず</rt></ruby>か<span class="hl">に します</span>。</td>
+        <td class="ex-pt">Deixo o quarto silencioso.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>音<rt>おと</rt></ruby>を <ruby>小<rt>ちい</rt></ruby>さ<span class="hl">く する</span>。</td>
+        <td class="ex-pt">Diminuo o volume.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>部屋<rt>へや</rt></ruby>を きれい<span class="hl">に します</span>。</td>
+        <td class="ex-pt">Vou deixar o quarto limpo.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Com substantivos, “<span class="jp">～にする</span>” também serve para indicar <strong>escolha</strong> em lojas ou restaurantes: “<span class="jp">バッグに します</span>” (vou ficar com a bolsa). Compare com “<span class="jp">～くなる / ～になる</span>”, que descreve a mudança sem apontar quem a causou. (Apoio: Rikai Básico 2, lição 16.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (～といい) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp"><ruby>明日<rt>あした</rt></ruby> <ruby>晴<rt>は</rt></ruby>れると いいですね。</span>
+      <span class="sec-pt">Espero que amanhã faça sol.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos <strong>desejar ou torcer para que algo aconteça</strong> (“espero que amanhã faça sol”, “tomara que a prova seja fácil”, “espero que melhore logo”), usamos a forma simples não passada seguida de “<span class="jp">と いい</span>” (literalmente “seria bom se...”).
+      </p>
+      <p>
+        Observe a diferença das partículas no fim: “<span class="jp">と いいね</span>” / “<span class="jp">と いいですね</span>” costuma compartilhar uma esperança ou desejar algo bom para outra pessoa; já “<span class="jp">と いいな</span>” costuma expressar um desejo pessoal pensando em voz alta.<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Forma simples não passada ＋ といい</div>
+    <div class="sub-rule">Com substantivos e NA-adjetivos afirmativos, usa-se “<span class="jp">だといい</span>”:</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">はれる</td>
+        <td class="c-plus">＋といいですね</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">はれる<span class="hl">と いいですね</span></td>
+        <td class="c-pt">espero que faça sol</td>
+      </tr>
+      <tr>
+        <td class="c-base">かんたんだ</td>
+        <td class="c-plus">＋といいな</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">かんたんだ<span class="hl">と いいな</span></td>
+        <td class="c-pt">tomara que seja fácil</td>
+      </tr>
+      <tr>
+        <td class="c-base">げんきに なる</td>
+        <td class="c-plus">＋といいですね</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">げんきに なる<span class="hl">と いいですね</span></td>
+        <td class="c-pt">espero que melhore</td>
+      </tr>
+      <tr>
+        <td class="c-base">ふらない</td>
+        <td class="c-plus">＋といいですね</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">ふらない<span class="hl">と いいですね</span></td>
+        <td class="c-pt">espero que não chova</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>明日<rt>あした</rt></ruby> <ruby>晴<rt>は</rt></ruby>れる<span class="hl">と いい</span>ですね。</td>
+        <td class="ex-pt">Espero que amanhã faça sol.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>試験<rt>しけん</rt></ruby>が <ruby>簡単<rt>かんたん</rt></ruby>だ<span class="hl">と いい</span>な。</td>
+        <td class="ex-pt">Tomara que a prova seja fácil.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>早<rt>はや</rt></ruby>く <ruby>元気<rt>げんき</rt></ruby>に なる<span class="hl">と いい</span>ですね。</td>
+        <td class="ex-pt">Espero que melhore logo.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>Conforme o contexto, “<span class="jp">～と いい</span>” também pode dar um conselho suave (ex.: <span class="jp"><ruby>薬<rt>くすり</rt></ruby>を <ruby>飲<rt>の</rt></ruby>むと いいですよ</span> - é bom você tomar um remédio).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (～ようになる) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp"><ruby>日本語<rt>にほんご</rt></ruby>が <ruby>読<rt>よ</rt></ruby>めるように なりました。</span>
+      <span class="sec-pt">Passei a conseguir ler japonês.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos descrever uma mudança que ocorreu ao longo do tempo - seja uma <strong>nova capacidade</strong> (“antes eu não lia japonês, agora passei a conseguir ler!”) ou uma <strong>mudança de hábito</strong> (“passei a correr de manhã”, “passei a não comer carne”) - usamos o verbo no não passado simples (dicionário, potencial ou negativa) seguido de “<span class="jp">ように なる</span>”.
+      </p>
+      <p>
+        Atenção à posição da negativa: em “<span class="jp"><ruby>食<rt>た</rt></ruby>べない ように なりました</span>”, a mudança levou a <em>não fazer</em> algo (“passei a não comer”); já em “<span class="jp">ように ならない</span>”, a própria mudança é negada (“não passa a...”).<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Conjugação (flexione “<span class="jp">なる</span>” como verbo do Grupo 1)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp"><span class="hl">ようになる</span></td>
+          <td class="jp"><span class="hl">ようになります</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp"><span class="hl">ようになった</span></td>
+          <td class="jp"><span class="hl">ようになりました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp"><span class="hl">ようにならない</span></td>
+          <td class="jp"><span class="hl">ようになりません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp"><span class="hl">ようにならなかった</span></td>
+          <td class="jp"><span class="hl">ようになりませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>日本語<rt>にほんご</rt></ruby>が <ruby>読<rt>よ</rt></ruby>める<span class="hl">ように なりました</span>。</td>
+        <td class="ex-pt">Passei a conseguir ler japonês.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>朝<rt>あさ</rt></ruby>、<ruby>走<rt>はし</rt></ruby>る<span class="hl">ように なった</span>。</td>
+        <td class="ex-pt">Passei a correr de manhã.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べない<span class="hl">ように なりました</span>。</td>
+        <td class="ex-pt">Passei a não comer carne.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>Para dizer que deixou de fazer algo habitual, também é comum usar “<span class="jp">～なくなる</span>” (ex.: <span class="jp"><ruby>肉<rt>にく</rt></ruby>を <ruby>食<rt>た</rt></ruby>べなくなりました</span> - parei de comer carne). Compare ainda com “<span class="jp">～ようにする</span>” (Dia 32), que destaca o esforço intencional. (Apoio: Rikai Básico 2, lição 18.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">に</span>”, “<span class="jp"><ruby>小<rt>ちい</rt></ruby>さく</span>”, “<span class="jp">くはない</span>”, “<span class="jp">ように</span>” ou “<span class="jp">といい</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      <ruby>図書館<rt>としょかん</rt></ruby>で <ruby>静<rt>しず</rt></ruby>か（　　　　） <ruby>勉強<rt>べんきょう</rt></ruby>して います。スマホの <ruby>音<rt>おと</rt></ruby>を（　　　　） します。この <ruby>辞書<rt>じしょ</rt></ruby>は <ruby>高<rt>たか</rt></ruby>（　　　　）けど、<ruby>安<rt>やす</rt></ruby>くも ないです。<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>が <ruby>読<rt>よ</rt></ruby>める（　　　　） なりました。<ruby>試験<rt>しけん</rt></ruby>に <ruby>合格<rt>ごうかく</rt></ruby>できる（　　　　）ですね。
+    </div>
+
+    <div class="prompt-line">
+      ❏ Transforme ou complete conforme a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>高<rt>たか</rt></ruby>い <span class="hint-pt">(negativo contrastivo na forma simples)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿<br>
+      ② <ruby>小<rt>ちい</rt></ruby>さい <span class="hint-pt">(tornar pequeno - forma de dicionário)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿<br>
+      ③ <ruby>読<rt>よ</rt></ruby>める（　　　　）。 <span class="hint-pt">(mudança de capacidade no passado simples)</span>
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① <ruby>音<rt>おと</rt></ruby>を <ruby>小<rt>ちい</rt></ruby>さく する。
+      <div class="write-line"></div>
+      ② <ruby>明日<rt>あした</rt></ruby> <ruby>晴<rt>は</rt></ruby>れると いいですね。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. に、<ruby>小<rt>ちい</rt></ruby>さく、くはない、ように、といい　／　2. ① <ruby>高<rt>たか</rt></ruby>くはない　② <ruby>小<rt>ちい</rt></ruby>さくする　③ ように なった　／　3. ① Diminuo o volume.　② Espero que amanhã faça sol.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, repare que “<span class="jp"><ruby>静<rt>しず</rt></ruby>かに</span>” (NA-adjetivo → <span class="jp">に</span>) modifica o verbo <span class="jp"><ruby>勉強<rt>べんきょう</rt></ruby>する</span>, enquanto “<span class="jp"><ruby>小<rt>ちい</rt></ruby>さく します</span>” (I-adjetivo → <span class="jp">くする</span>) indica que você mesmo diminui o volume.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 13 (6/6)</div>
+</section>
+
+</body>
+</html>

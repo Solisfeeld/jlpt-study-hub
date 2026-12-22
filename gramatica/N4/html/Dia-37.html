@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい37か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.75;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.38;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.46;
+      margin-bottom: 5px;
+    }
+
+    .body-text p {
+      margin-bottom: 4.5px;
+    }
+
+    .sub-heading {
+      font-size: 9.2pt;
+      font-weight: 700;
+      margin-top: 7px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9pt;
+      margin-bottom: 4px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 3px 0 7px 6mm;
+      font-size: 9.1pt;
+    }
+
+    .drill-table td {
+      padding: 1.5px 6px 1.5px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 4px 0 9px 0;
+      font-size: 8.6pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .clean-table.compact th,
+    .clean-table.compact td {
+      padding: 3px 7px;
+      font-size: 8.3pt;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+
+    .ex-table td {
+      padding: 2.8px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 1.8;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9pt;
+      line-height: 1.42;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.48;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.4;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (～たらどう) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 10）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">37</span>か　もっと <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>れば よかった
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col"><ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>ん<span class="hl-bold">だら どうですか</span>。</td>
+          <td class="use-col">・Utiliza-se para sugerir uma ação ou solução (“que tal...?”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この <ruby>建物<rt>たてもの</rt></ruby>は <ruby>古<rt>ふる</rt></ruby>い<span class="hl-bold">と <ruby>考<rt>かんが</rt></ruby>えられて います</span>。</td>
+          <td class="use-col">・Utiliza-se para apresentar uma interpretação aceita (“considera-se que”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この <ruby>日<rt>ひ</rt></ruby>は <ruby>休日<rt>きゅうじつ</rt></ruby><span class="hl-bold">と されて います</span>。</td>
+          <td class="use-col">・Utiliza-se para relatar uma convenção, regra ou avaliação oficial.</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この <ruby>町<rt>まち</rt></ruby>は <ruby>住<rt>す</rt></ruby>みやすい<span class="hl-bold">と <ruby>言<rt>い</rt></ruby>われて います</span>。</td>
+          <td class="use-col">・Utiliza-se para relatar uma informação difundida (“diz-se que”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col">もっと <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>れ<span class="hl-bold">ば よかった</span>。</td>
+          <td class="use-col">・Utiliza-se para expressar arrependimento (“devia ter feito...”).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp"><ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>んだら どうですか。</span> Que tal descansar um pouco?
+    </div>
+
+    <div class="body-text">
+      <p>
+        Para <strong>dar um conselho ou sugerir uma solução</strong> (“que tal descansar um pouco?”, “por que não pergunta ao professor?”), acrescentamos “<span class="jp">ら</span>” ao passado simples do verbo (formando “<span class="jp">～たら / ～だら</span>”, Dia 27) e fechamos com “<span class="jp">どう？</span>” (casual) ou “<span class="jp">どうですか。</span>” (polido).<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Passado simples ＋ ら ＋ どう ／ どうですか</div>
+    <table class="clean-table compact">
+      <thead>
+        <tr>
+          <th style="width: 26%;">Passado simples</th>
+          <th style="width: 34%;">Sugestão informal</th>
+          <th style="width: 40%;">Sugestão polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">やすんだ</td>
+          <td class="jp">やすん<span class="hl">だらどう？</span></td>
+          <td class="jp">やすん<span class="hl">だらどうですか。</span></td>
+        </tr>
+        <tr>
+          <td class="jp">きいた</td>
+          <td class="jp">きい<span class="hl">たらどう？</span></td>
+          <td class="jp">きい<span class="hl">たらどうですか。</span></td>
+        </tr>
+        <tr>
+          <td class="jp">のんだ</td>
+          <td class="jp">のん<span class="hl">だらどう？</span></td>
+          <td class="jp">のん<span class="hl">だらどうですか。</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>ん<span class="hl">だら どうですか</span>。</td>
+        <td class="ex-pt">Que tal descansar um pouco?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>先生<rt>せんせい</rt></ruby>に <ruby>聞<rt>き</rt></ruby>い<span class="hl">たら どう</span>？</td>
+        <td class="ex-pt">Por que não pergunta ao professor?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>少<rt>すこ</rt></ruby>し <ruby>水<rt>みず</rt></ruby>を <ruby>飲<rt>の</rt></ruby>ん<span class="hl">だら どうですか</span>。</td>
+        <td class="ex-pt">Que tal beber um pouco de água?</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>Dependendo da entonação, “<span class="jp">～たら どう？</span>” pode soar como crítica ou impaciência. Evite usar “<span class="jp">～たら どうですか</span>” com superiores (professores ou chefes).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (～と考えられている) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp">この <ruby>建物<rt>たてもの</rt></ruby>は <ruby>古<rt>ふる</rt></ruby>いと <ruby>考<rt>かんが</rt></ruby>えられて います。</span>
+      <span class="sec-pt">Considera-se que este edifício é antigo.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Nos pontos 2, 3 e 4 de hoje, fechamos um trio muito frequente em textos explicativos, notícias e provas de leitura. O primeiro, “<span class="jp">～と <ruby>考<rt>かんが</rt></ruby>えられて いる</span>”, serve para <strong>relatar uma interpretação geralmente aceita</strong> (“considera-se que este edifício é antigo”, “acredita-se que pessoas viviam aqui”) sem apresentá-la como opinião pessoal do autor.
+      </p>
+      <p>
+        A construção parte da passiva de “<span class="jp"><ruby>考<rt>かんが</rt></ruby>える</span>” (<span class="jp">かんがえられる</span>) seguida de “<span class="jp">ている</span>”. Com substantivos e NA-adjetivos no afirmativo não passado, mantém-se “<span class="jp">だ</span>” antes de “<span class="jp">と</span>” (<span class="jp"><ruby>有効<rt>ゆうこう</rt></ruby><strong>だ</strong>と <ruby>考<rt>かんが</rt></ruby>えられて います</span>).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Simples × Polida</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 50%;">Forma simples</th>
+          <th style="width: 50%;">Forma polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp"><span class="hl">とかんがえられている</span></td>
+          <td class="jp"><span class="hl">とかんがえられています</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この <ruby>建物<rt>たてもの</rt></ruby>は <ruby>古<rt>ふる</rt></ruby>い<span class="hl">と <ruby>考<rt>かんが</rt></ruby>えられて います</span>。</td>
+        <td class="ex-pt">Considera-se que este edifício é antigo.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">ここに <ruby>人<rt>ひと</rt></ruby>が <ruby>住<rt>す</rt></ruby>んで いた<span class="hl">と <ruby>考<rt>かんが</rt></ruby>えられて いる</span>。</td>
+        <td class="ex-pt">Acredita-se que pessoas viviam aqui.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>方法<rt>ほうほう</rt></ruby>は <ruby>有効<rt>ゆうこう</rt></ruby>だ<span class="hl">と <ruby>考<rt>かんが</rt></ruby>えられて います</span>。</td>
+        <td class="ex-pt">Considera-se que este método é eficaz.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>“<span class="jp">～と <ruby>思<rt>おも</rt></ruby>われて いる</span>” tem uso semelhante. Note que a estrutura apenas relata a interpretação geral - ela por si só não comprova que a afirmação seja verdadeira.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (～とされている) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp">この <ruby>日<rt>ひ</rt></ruby>は <ruby>休日<rt>きゅうじつ</rt></ruby>と されて います。</span>
+      <span class="sec-pt">Este dia é considerado dia de folga.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        O segundo item do trio, “<span class="jp">～と されて いる</span>” (polida: “<span class="jp">～と されて います</span>”), parte da passiva de “<span class="jp">する</span>” (<span class="jp">される</span> ＋ <span class="jp">ている</span>) e serve para apresentar uma <strong>regra, classificação oficial, convenção social ou avaliação aceita</strong> (“este dia é considerado dia de folga”, “este método é tido como eficaz”, “este dia é considerado feriado”).
+      </p>
+      <p>
+        Com substantivos e NA-adjetivos no afirmativo não passado, o “<span class="jp">だ</span>” antes de “<span class="jp">と</span>” pode aparecer ou ficar de fora: compare “<span class="jp"><ruby>休日<rt>きゅうじつ</rt></ruby>と されて いる</span>” e “<span class="jp"><ruby>有効<rt>ゆうこう</rt></ruby>だと されて いる</span>”.<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Simples × Polida</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 50%;">Forma simples</th>
+          <th style="width: 50%;">Forma polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp"><span class="hl">とされている</span></td>
+          <td class="jp"><span class="hl">とされています</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この <ruby>日<rt>ひ</rt></ruby>は <ruby>休日<rt>きゅうじつ</rt></ruby><span class="hl">と されて います</span>。</td>
+        <td class="ex-pt">Este dia é considerado dia de folga.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>方法<rt>ほうほう</rt></ruby>は <ruby>有効<rt>ゆうこう</rt></ruby>だ<span class="hl">と されて いる</span>。</td>
+        <td class="ex-pt">Este método é tido como eficaz.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>日<rt>ひ</rt></ruby>は <ruby>祝日<rt>しゅくじつ</rt></ruby><span class="hl">と されて います</span>。</td>
+        <td class="ex-pt">Este dia é considerado feriado.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Enquanto “<span class="jp">～と <ruby>考<rt>かんが</rt></ruby>えられて いる</span>” (item 2) foca em uma interpretação ou hipótese, “<span class="jp">～と されて いる</span>” destaca uma convenção ou classificação definida socialmente.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (～と言われている) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp">この <ruby>町<rt>まち</rt></ruby>は <ruby>住<rt>す</rt></ruby>みやすいと <ruby>言<rt>い</rt></ruby>われて います。</span>
+      <span class="sec-pt">Diz-se que esta cidade é agradável para morar.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Fechando o trio dos textos explicativos, “<span class="jp">～と <ruby>言<rt>い</rt></ruby>われて いる</span>” (de “<span class="jp">いう → いわれる → いわれている</span>”) apresenta algo <strong>que se diz ou circula entre as pessoas</strong> - crenças, fama de um lugar ou explicações populares - sem identificar quem fez a afirmação (“diz-se que esta cidade é agradável para morar”, “dizem que esta loja é famosa”).
+      </p>
+      <p>
+        Com substantivos e NA-adjetivos no afirmativo não passado, mantém-se “<span class="jp">だ</span>” antes de “<span class="jp">と</span>” (<span class="jp"><ruby>有名<rt>ゆうめい</rt></ruby><strong>だ</strong>と <ruby>言<rt>い</rt></ruby>われて いる</span>). Assim como os anteriores, não garante que a afirmação seja verdadeira.<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Quadro comparativo do trio (itens 2, 3 e 4)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 42%;">Construção</th>
+          <th style="width: 58%;">Ênfase</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">と <ruby>考<rt>かんが</rt></ruby>えられて いる（います）</td>
+          <td>interpretação aceita (“considera-se / acredita-se que”)</td>
+        </tr>
+        <tr>
+          <td class="jp">と されて いる（います）</td>
+          <td>classificação ou convenção (“é considerado / tido como”)</td>
+        </tr>
+        <tr>
+          <td class="jp"><span class="hl">と <ruby>言<rt>い</rt></ruby>われて いる（います）</span></td>
+          <td>informação que circula (“diz-se / dizem que”)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この <ruby>町<rt>まち</rt></ruby>は <ruby>住<rt>す</rt></ruby>みやすい<span class="hl">と <ruby>言<rt>い</rt></ruby>われて います</span>。</td>
+        <td class="ex-pt">Diz-se que esta cidade é agradável para morar.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>店<rt>みせ</rt></ruby>は <ruby>有名<rt>ゆうめい</rt></ruby>だ<span class="hl">と <ruby>言<rt>い</rt></ruby>われて いる</span>。</td>
+        <td class="ex-pt">Dizem que esta loja é famosa.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>料理<rt>りょうり</rt></ruby>は <ruby>体<rt>からだ</rt></ruby>に いい<span class="hl">と <ruby>言<rt>い</rt></ruby>われて います</span>。</td>
+        <td class="ex-pt">Dizem que este prato faz bem à saúde.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>Em textos do JLPT, essas três construções costumam introduzir o senso comum - fique atento caso o parágrafo seguinte traga “<span class="jp">しかし</span>” ou “<span class="jp">でも</span>” (“porém...”) para apresentar o ponto de vista real do autor.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (～ばよかった) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp">もっと <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>れば よかった。</span>
+      <span class="sec-pt">Devia ter ido dormir mais cedo.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Fechando os 185 pontos do N4: para expressar <strong>arrependimento</strong> - dizendo que teria sido melhor ter feito algo que não fez (“devia ter ido dormir mais cedo”, “devia ter estudado mais”) ou não ter feito algo que ocorreu (“não devia ter dito isso”) - juntamos o <strong>condicional em “<span class="jp">～ば</span>”</strong> (Dia 10) com “<span class="jp">よかった</span>”!
+      </p>
+      <p>
+        Para lamentar algo que você <strong>fez</strong>, basta partir da negativa em “<span class="jp">ない</span>”, trocar “<span class="jp">ない</span>” por “<span class="jp">なければ</span>” e acrescentar “<span class="jp">よかった</span>” (<span class="jp">いわなければ よかった</span>).<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Condicional em ば（ou なければ）＋ よかった</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">Dicionário</th>
+          <th style="width: 30%;">Condição</th>
+          <th style="width: 46%;">Arrependimento</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">ねる</td>
+          <td class="jp">ねれば</td>
+          <td class="jp">ねれ<span class="hl">ばよかった</span> (devia ter dormido)</td>
+        </tr>
+        <tr>
+          <td class="jp">べんきょうする</td>
+          <td class="jp">べんきょうすれば</td>
+          <td class="jp">べんきょうすれ<span class="hl">ばよかった</span> (devia ter estudado)</td>
+        </tr>
+        <tr>
+          <td class="jp">いう</td>
+          <td class="jp">いわなければ</td>
+          <td class="jp">いわなけれ<span class="hl">ばよかった</span> (não devia ter dito)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">もっと <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>れ<span class="hl">ば よかった</span>。</td>
+        <td class="ex-pt">Devia ter ido dormir mais cedo.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">そんな ことを <ruby>言<rt>い</rt></ruby>わなけれ<span class="hl">ば よかった</span>。</td>
+        <td class="ex-pt">Não devia ter dito isso.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">もっと <ruby>勉強<rt>べんきょう</rt></ruby>すれ<span class="hl">ば よかった</span>。</td>
+        <td class="ex-pt">Devia ter estudado mais.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>Compare com o Dia 21: “<span class="jp">～て よかった</span>” mostra <strong>satisfação / alívio</strong> com o que realmente aconteceu (“que bom que encontrei você”); aqui, “<span class="jp">～ば よかった</span>” expressa <strong>arrependimento</strong> por uma alternativa que não se realizou.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">と <ruby>言<rt>い</rt></ruby>われて います</span>”, “<span class="jp">と <ruby>考<rt>かんが</rt></ruby>えられて います</span>”, “<span class="jp">と されて います</span>”, “<span class="jp">ば よかった</span>” ou “<span class="jp">たら どうですか</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      この <ruby>町<rt>まち</rt></ruby>は <ruby>住<rt>す</rt></ruby>みやすい（　　　　）。ここには <ruby>昔<rt>むかし</rt></ruby> <ruby>人<rt>ひと</rt></ruby>が <ruby>住<rt>す</rt></ruby>んで いた（　　　　）。<ruby>五月<rt>ごがつ</rt></ruby>の この <ruby>日<rt>ひ</rt></ruby>は <ruby>祝日<rt>しゅくじつ</rt></ruby>（　　　　）。<ruby>昨日<rt>きのう</rt></ruby>は <ruby>遅<rt>おそ</rt></ruby>くまで <ruby>起<rt>お</rt></ruby>きて いて、もっと <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>れ（　　　　）。「<ruby>疲<rt>つか</rt></ruby>れたでしょう。<ruby>早<rt>はや</rt></ruby>く <ruby>帰<rt>かえ</rt></ruby>っ（　　　　）。」
+    </div>
+
+    <div class="prompt-line">
+      ❏ Transforme ou complete conforme a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>休<rt>やす</rt></ruby>む <span class="hint-pt">(sugira uma pausa com どう na fala informal)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿<br>
+      ② <ruby>住<rt>す</rt></ruby>みやすい（　　　　）。 <span class="hint-pt">(diz-se que é bom de morar - forma simples)</span><br>
+      ③ <ruby>寝<rt>ね</rt></ruby>る <span class="hint-pt">(devia ter ido dormir - arrependimento)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① この <ruby>方法<rt>ほうほう</rt></ruby>は <ruby>有効<rt>ゆうこう</rt></ruby>だと されて いる。
+      <div class="write-line"></div>
+      ② そんな ことを <ruby>言<rt>い</rt></ruby>わなければ よかった。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. と <ruby>言<rt>い</rt></ruby>われて います、と <ruby>考<rt>かんが</rt></ruby>えられて います、と されて います、ば よかった、たら どうですか　／　2. ① <ruby>休<rt>やす</rt></ruby>んだらどう？　② と <ruby>言<rt>い</rt></ruby>われて いる　③ <ruby>寝<rt>ね</rt></ruby>ればよかった　／　3. ① Este método é tido como eficaz.　② Não devia ter dito isso.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Parabéns! Com este Dia 37, você concluiu todos os 185 pontos gramaticais do JLPT N4 na sequência completa do Bunpro.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 37 (6/6)</div>
+</section>
+
+</body>
+</html>

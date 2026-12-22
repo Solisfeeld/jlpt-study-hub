@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい7か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5.5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.78;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .body-text p {
+      margin-bottom: 5px;
+    }
+
+    .sub-heading {
+      font-size: 9.3pt;
+      font-weight: 700;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9.1pt;
+      margin-bottom: 5px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 4px 0 8px 6mm;
+      font-size: 9.2pt;
+    }
+
+    .drill-table td {
+      padding: 2px 6px 2px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.7pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 7px;
+    }
+
+    .ex-table td {
+      padding: 3px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.82;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9.1pt;
+      line-height: 1.44;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (とうとう) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 2）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">7</span>か　とうとう <ruby>試験<rt>しけん</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col"><span class="hl-bold">とうとう</span> <ruby>試験<rt>しけん</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました。</td>
+          <td class="use-col">・Utiliza-se quando algo finalmente acontece após uma espera ou processo.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>電車<rt>でんしゃ</rt></ruby>は バス<span class="hl-bold">より</span> <ruby>速<rt>はや</rt></ruby>いです。</td>
+          <td class="use-col">・Utiliza-se para comparar duas coisas ou ações (“mais ... do que”).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>一時間<rt>いちじかん</rt></ruby><span class="hl-bold">ごとに</span> <ruby>休<rt>やす</rt></ruby>みます。</td>
+          <td class="use-col">・Utiliza-se para indicar algo que se repete a cada intervalo ou ocasião.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><span class="hl-bold">なるべく</span> <ruby>早<rt>はや</rt></ruby>く <ruby>来<rt>き</rt></ruby>て ください。</td>
+          <td class="use-col">・Utiliza-se para pedir ou tentar fazer algo na medida do possível.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>今<rt>いま</rt></ruby>から <ruby>出<rt>で</rt></ruby>かける <span class="hl-bold">ところです</span>。</td>
+          <td class="use-col">・Utiliza-se para dizer que uma ação está prestes a começar agora mesmo.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp">とうとう <ruby>試験<rt>しけん</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました。</span> Finalmente a prova terminou.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando algo <strong>finalmente / por fim</strong> acontece depois de uma longa espera ou de uma série de acontecimentos, usamos o advérbio “<span class="jp">とうとう</span>”. O detalhe mais importante é que o desfecho pode ser <strong>positivo</strong> (terminar a prova, concluir a tarefa) <strong>ou negativo</strong> (por fim começou a chover quando não queríamos).<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① とうとう ＋ oração</div>
+    <div class="sub-rule">Por ser um advérbio, “<span class="jp">とうとう</span>” não muda de forma; coloca-se antes do resultado alcançado.</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><span class="hl">とうとう</span></td>
+        <td class="c-plus">＋しけんが おわりました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">とうとう</span> しけんが おわりました</td>
+        <td class="c-pt">finalmente a prova terminou</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">とうとう</span></td>
+        <td class="c-plus">＋あめが ふりはじめました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">とうとう</span> あめが ふりはじめました</td>
+        <td class="c-pt">por fim começou a chover</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">とうとう</span></td>
+        <td class="c-plus">＋しゅくだいが おわりました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">とうとう</span> しゅくだいが おわりました</td>
+        <td class="c-pt">finalmente terminei a tarefa</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><span class="hl">とうとう</span> <ruby>試験<rt>しけん</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました。</td>
+        <td class="ex-pt">Finalmente a prova terminou.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><span class="hl">とうとう</span> <ruby>雨<rt>あめ</rt></ruby>が <ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた。</td>
+        <td class="ex-pt">Por fim começou a chover.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><span class="hl">とうとう</span> <ruby>宿題<rt>しゅくだい</rt></ruby>が <ruby>終<rt>お</rt></ruby>わりました。</td>
+        <td class="ex-pt">Finalmente terminei a tarefa.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>Compare com “<span class="jp">ようやく</span>”: “<span class="jp">ようやく</span>” frequentemente destaca esforço ou alívio após esperar por algo desejado; já “<span class="jp">とうとう</span>” destaca a chegada do desfecho final, seja ele bom ou ruim.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (より) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp"><ruby>電車<rt>でんしゃ</rt></ruby>は バスより <ruby>速<rt>はや</rt></ruby>いです。</span>
+      <span class="sec-pt">O trem é mais rápido que o ônibus.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Em português, comparamos duas coisas dizendo “<strong>mais</strong> rápido <strong>do que</strong> o ônibus”. Em japonês, o adjetivo não precisa mudar de forma (não precisa colocar nenhuma palavra de “mais” antes de “<span class="jp"><ruby>速<rt>はや</rt></ruby>い</span>”): basta colocar “<span class="jp">より</span>” (“do que”) logo depois da palavra que serve de referência!
+      </p>
+      <p>
+        Também podemos usar a estrutura “<span class="jp">A より B のほうが</span>”, que destaca B como a opção que tem a característica em maior grau (“gosto mais de cachorros do que de gatos”).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① A は B より ＋ predicado</div>
+    <div class="sub-rule">Coloque “<span class="jp">より</span>” logo depois do item B (a referência da comparação):</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">でんしゃは バス</td>
+        <td class="c-plus">＋より はやい</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">でんしゃは バス<span class="hl">より</span> はやい</td>
+        <td class="c-pt">o trem é mais rápido que o ônibus</td>
+      </tr>
+      <tr>
+        <td class="c-base">きょうは きのう</td>
+        <td class="c-plus">＋より さむい</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">きょうは きのう<span class="hl">より</span> さむい</td>
+        <td class="c-pt">hoje está mais frio que ontem</td>
+      </tr>
+      <tr>
+        <td class="c-base">いぬは ねこ</td>
+        <td class="c-plus">＋より おおきい</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">いぬは ねこ<span class="hl">より</span> おおきい</td>
+        <td class="c-pt">cachorros são maiores que gatos</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Destacando a preferência: A より B のほうが</div>
+    <div class="sub-rule">Aqui, B recebe “<span class="jp">のほうが</span>” para marcar claramente qual dos dois vence na comparação:</div>
+    <ul class="dot-list">
+      <li>・<span class="jp"><ruby>猫<rt>ねこ</rt></ruby><span class="hl">より</span> <ruby>犬<rt>いぬ</rt></ruby>のほうが <ruby>好<rt>す</rt></ruby>きです。</span> (Gosto mais de cachorros do que de gatos.)</li>
+      <li>・<span class="jp"><ruby>歩<rt>ある</rt></ruby>く<span class="hl">より</span> <ruby>走<rt>はし</rt></ruby>るほうが <ruby>速<rt>はや</rt></ruby>いです。</span> (Correr é mais rápido do que caminhar.)</li>
+    </ul>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>電車<rt>でんしゃ</rt></ruby>は バス<span class="hl">より</span> <ruby>速<rt>はや</rt></ruby>いです。</td>
+        <td class="ex-pt">O trem é mais rápido que o ônibus.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>今日<rt>きょう</rt></ruby>は <ruby>昨日<rt>きのう</rt></ruby><span class="hl">より</span> <ruby>寒<rt>さむ</rt></ruby>い。</td>
+        <td class="ex-pt">Hoje está mais frio do que ontem.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>猫<rt>ねこ</rt></ruby><span class="hl">より</span> <ruby>犬<rt>いぬ</rt></ruby>のほうが <ruby>好<rt>す</rt></ruby>きです。</td>
+        <td class="ex-pt">Gosto mais de cachorros do que de gatos.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>Como mostra o segundo exemplo da seção ②, “<span class="jp">より</span>” também compara ações colocando verbos na forma simples diretamente antes dele. (Apoio: Rikai Básico 2, lição 12.)
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (ごとに) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp"><ruby>一時間<rt>いちじかん</rt></ruby>ごとに <ruby>休<rt>やす</rt></ruby>みます。</span>
+      <span class="sec-pt">Descanso a cada hora.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos dizer que algo se repete <strong>“a cada intervalo / unidade”</strong> (“descanso a cada hora”, “faço um registro a cada dia”) ou que algo acontece <strong>“toda vez que...”</strong> (“toda vez que nos encontramos, fico mais animado”), colocamos “<span class="jp">ごとに</span>” logo depois do intervalo, substantivo ou verbo.<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Intervalo, Substantivo ou Verbo no dicionário ＋ ごとに</div>
+    <div class="sub-rule">Acrescenta-se “<span class="jp">ごとに</span>” diretamente após o intervalo ou o verbo na forma de dicionário:</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>一時間<rt>いちじかん</rt></ruby></td>
+        <td class="c-plus">＋ごとに</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>一時間<rt>いちじかん</rt></ruby><span class="hl">ごとに</span></td>
+        <td class="c-pt">a cada hora</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>三日<rt>みっか</rt></ruby></td>
+        <td class="c-plus">＋ごとに</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>三日<rt>みっか</rt></ruby><span class="hl">ごとに</span></td>
+        <td class="c-pt">a cada três dias</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>一日<rt>いちにち</rt></ruby></td>
+        <td class="c-plus">＋ごとに</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>一日<rt>いちにち</rt></ruby><span class="hl">ごとに</span></td>
+        <td class="c-pt">a cada dia</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>会<rt>あ</rt></ruby>う</td>
+        <td class="c-plus">＋ごとに</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>会<rt>あ</rt></ruby>う<span class="hl">ごとに</span></td>
+        <td class="c-pt">toda vez que nos encontramos</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Compare com “<span class="jp">に</span>” de frequência (Dia 06)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">Expressão</th>
+          <th style="width: 35%;">Ideia</th>
+          <th style="width: 35%;">Exemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">Período ＋ <strong>に</strong> (Dia 06)</td>
+          <td>Conta quantas vezes dentro de um período</td>
+          <td class="jp"><ruby>一日<rt>いちにち</rt></ruby><strong>に</strong> <ruby>二回<rt>にかい</rt></ruby> (2 vezes por dia)</td>
+        </tr>
+        <tr>
+          <td class="jp">Intervalo ＋ <strong><span class="hl">ごとに</span></strong></td>
+          <td>Repete a cada unidade / intervalo</td>
+          <td class="jp"><ruby>三日<rt>みっか</rt></ruby><span class="hl">ごとに</span> (a cada 3 dias)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>一時間<rt>いちじかん</rt></ruby><span class="hl">ごとに</span> <ruby>休<rt>やす</rt></ruby>みます。</td>
+        <td class="ex-pt">Descanso a cada hora.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>会<rt>あ</rt></ruby>う<span class="hl">ごとに</span> <ruby>元気<rt>げんき</rt></ruby>に なります。</td>
+        <td class="ex-pt">Fico mais animado toda vez que nos encontramos.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>一日<rt>いちにち</rt></ruby><span class="hl">ごとに</span> <ruby>記録<rt>きろく</rt></ruby>します。</td>
+        <td class="ex-pt">Faço um registro a cada dia.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Quando usado com verbos (como “<span class="jp"><ruby>会<rt>あ</rt></ruby>うごとに</span>” no exemplo 2), “<span class="jp">ごとに</span>” costuma descrever uma mudança que se repete ou vai aumentando toda vez que aquela ação acontece.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (なるべく) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp">なるべく <ruby>早<rt>はや</rt></ruby>く <ruby>来<rt>き</rt></ruby>て ください。</span>
+      <span class="sec-pt">Venha o mais cedo possível.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Sabe quando pedimos ou prometemos fazer algo <strong>“na medida do possível”</strong>, <strong>“o máximo possível”</strong> ou <strong>“sempre que der”</strong> (“venha o mais cedo possível”, “vou tentar falar em japonês sempre que possível”)? Em japonês, usamos o advérbio “<span class="jp">なるべく</span>”.
+      </p>
+      <p>
+        Repare na nuance: “<span class="jp">なるべく</span>” não garante que vai dar certo 100% das vezes - ele indica <strong>esforço e boa intenção</strong> dentro do que for viável.<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① なるべく ＋ oração</div>
+    <div class="sub-rule">Por ser um advérbio, “<span class="jp">なるべく</span>” não muda de forma; vem antes da ação ou característica desejada.</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><span class="hl">なるべく</span></td>
+        <td class="c-plus">＋はやく きて ください</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">なるべく</span> はやく きて ください</td>
+        <td class="c-pt">venha o mais cedo possível</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">なるべく</span></td>
+        <td class="c-plus">＋にほんごで はなします</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">なるべく</span> にほんごで はなします</td>
+        <td class="c-pt">falarei em japonês sempre que possível</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">なるべく</span></td>
+        <td class="c-plus">＋はやく ねます</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">なるべく</span> はやく ねます</td>
+        <td class="c-pt">vou procurar dormir o mais cedo possível</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Observações práticas</div>
+    <ul class="dot-list">
+      <li>・É muito usado com pedidos (“<span class="jp">～て ください</span>”) e intenções pessoais (“vou procurar...”).</li>
+      <li>・Funciona muito bem antes de advérbios como “<span class="jp"><ruby>早<rt>はや</rt></ruby>く</span>” (cedo / rápido), “<span class="jp"><ruby>多<rt>おお</rt></ruby>く</span>” (muito) e “<span class="jp"><ruby>安<rt>やす</rt></ruby>く</span>” (barato).</li>
+    </ul>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><span class="hl">なるべく</span> <ruby>早<rt>はや</rt></ruby>く <ruby>来<rt>き</rt></ruby>て ください。</td>
+        <td class="ex-pt">Venha o mais cedo possível.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><span class="hl">なるべく</span> <ruby>日本語<rt>にほんご</rt></ruby>で <ruby>話<rt>はな</rt></ruby>します。</td>
+        <td class="ex-pt">Falarei em japonês sempre que possível.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><span class="hl">なるべく</span> <ruby>早<rt>はや</rt></ruby>く <ruby>寝<rt>ね</rt></ruby>ます。</td>
+        <td class="ex-pt">Vou procurar dormir o mais cedo possível.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>“<span class="jp">できるだけ</span>” é uma alternativa muito próxima de “<span class="jp">なるべく</span>”, com sentido praticamente igual (“na medida do possível / o máximo que puder”).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (～るところだ) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp"><ruby>今<rt>いま</rt></ruby>から <ruby>出<rt>で</rt></ruby>かける ところです。</span>
+      <span class="sec-pt">Estou prestes a sair.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos dizer que uma ação vai <strong>começar imediatamente / neste exato instante</strong> (“estou prestes a sair de casa”, “estou quase indo comer”), usamos o verbo na <strong>forma de dicionário inteira</strong> seguido de “<span class="jp">ところだ</span>” (polida: “<span class="jp">ところです</span>”).
+      </p>
+      <p>
+        Atenção para não se enganar com o nome “<span class="jp">～るところだ</span>”: mesmo verbos que <strong>não terminam em “<span class="jp">る</span>”</strong> entram normalmente na forma de dicionário, sem acrescentar nada (ex.: <span class="jp">いく ところです</span> = estou prestes a ir).<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Verbo na forma de dicionário ＋ ところだ ／ ところです</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">でかける</td>
+        <td class="c-plus">＋ところです</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">でかける<span class="hl">ところです</span></td>
+        <td class="c-pt">estou prestes a sair</td>
+      </tr>
+      <tr>
+        <td class="c-base">たべる</td>
+        <td class="c-plus">＋ところです</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">たべる<span class="hl">ところです</span></td>
+        <td class="c-pt">estou prestes a comer</td>
+      </tr>
+      <tr>
+        <td class="c-base">いく</td>
+        <td class="c-plus">＋ところです</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">いく<span class="hl">ところです</span></td>
+        <td class="c-pt">estou prestes a ir</td>
+      </tr>
+      <tr>
+        <td class="c-base">でんわする</td>
+        <td class="c-plus">＋ところだった</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">でんわする<span class="hl">ところだった</span></td>
+        <td class="c-pt">eu estava prestes a telefonar</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Conjugação</div>
+    <div class="sub-rule">Mantenha o verbo no dicionário e flexione apenas o final “<span class="jp">だ</span>” ou “<span class="jp">です</span>” para o presente ou o passado:</div>
+
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 26%;">Forma</th>
+          <th style="width: 26%;">Simples</th>
+          <th style="width: 28%;">Polida</th>
+          <th style="width: 20%;">Sentido</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado</td>
+          <td class="jp">たべる<span class="hl">ところだ</span></td>
+          <td class="jp">たべる<span class="hl">ところです</span></td>
+          <td>estou prestes a comer</td>
+        </tr>
+        <tr>
+          <td>Passado</td>
+          <td class="jp">たべる<span class="hl">ところだった</span></td>
+          <td class="jp">たべる<span class="hl">ところでした</span></td>
+          <td>estava prestes a comer</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>今<rt>いま</rt></ruby>から <ruby>出<rt>で</rt></ruby>かける <span class="hl">ところです</span>。</td>
+        <td class="ex-pt">Estou prestes a sair.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>電話<rt>でんわ</rt></ruby>する <span class="hl">ところだった</span>。</td>
+        <td class="ex-pt">Eu estava prestes a telefonar.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>今<rt>いま</rt></ruby>から <ruby>食<rt>た</rt></ruby>べる <span class="hl">ところです</span>。</td>
+        <td class="ex-pt">Estou prestes a comer.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>No passado (“<span class="jp">ところだった</span>”), indica que algo estava quase acontecendo naquele momento. No Dia 31 veremos as outras duas etapas com “<span class="jp">ところ</span>”: “<span class="jp">～ている ところだ</span>” (fazendo agora mesmo) e “<span class="jp">～た ところだ</span>” (acabou de fazer).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">より</span>”, “<span class="jp">なるべく</span>”, “<span class="jp">ごとに</span>”, “<span class="jp">とうとう</span>” ou “<span class="jp">ところ</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      <ruby>今年<rt>ことし</rt></ruby>の <ruby>冬<rt>ふゆ</rt></ruby>は <ruby>去年<rt>きょねん</rt></ruby>（　　　　） <ruby>寒<rt>さむ</rt></ruby>いです。<ruby>試験<rt>しけん</rt></ruby>のために、<ruby>毎日<rt>まいにち</rt></ruby>（　　　　） <ruby>早<rt>はや</rt></ruby>く <ruby>起<rt>お</rt></ruby>きて <ruby>勉強<rt>べんきょう</rt></ruby>しました。<ruby>一時間<rt>いちじかん</rt></ruby>（　　　　） <ruby>少<rt>すこ</rt></ruby>し <ruby>休<rt>やす</rt></ruby>みました。そして、（　　　　） <ruby>試験<rt>しけん</rt></ruby>に <ruby>合格<rt>ごうかく</rt></ruby>しました！<ruby>今<rt>いま</rt></ruby>から <ruby>家族<rt>かぞく</rt></ruby>に <ruby>電話<rt>でんわ</rt></ruby>する（　　　　）です。
+    </div>
+
+    <div class="prompt-line">
+      ❏ Complete as lacunas abaixo seguindo a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>犬<rt>いぬ</rt></ruby>は <ruby>猫<rt>ねこ</rt></ruby>（　　　） <ruby>大<rt>おお</rt></ruby>きい。 <span class="hint-pt">(cachorros são maiores que gatos)</span><br>
+      ② <ruby>三日<rt>みっか</rt></ruby>（　　　） <ruby>練習<rt>れんしゅう</rt></ruby>します。 <span class="hint-pt">(a cada três dias)</span><br>
+      ③ <ruby>今<rt>いま</rt></ruby>から <ruby>食<rt>た</rt></ruby>べる（　　　）です。 <span class="hint-pt">(estou prestes a comer)</span>
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① <ruby>会<rt>あ</rt></ruby>うごとに <ruby>元気<rt>げんき</rt></ruby>に なります。
+      <div class="write-line"></div>
+      ② なるべく <ruby>日本語<rt>にほんご</rt></ruby>で <ruby>話<rt>はな</rt></ruby>します。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. より、なるべく、ごとに、とうとう、ところ　／　2. ① より　② ごとに　③ ところ　／　3. ① Fico mais animado toda vez que nos encontramos.　② Falarei em japonês sempre que possível.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, repare que “<span class="jp"><ruby>今<rt>いま</rt></ruby>から</span>” (agora mesmo) combina naturalmente com “<span class="jp">～るところです</span>” para indicar que a ação vai começar naquele instante.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 07 (6/6)</div>
+</section>
+
+</body>
+</html>

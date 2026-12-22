@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい16か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5.5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.78;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .body-text p {
+      margin-bottom: 5px;
+    }
+
+    .sub-heading {
+      font-size: 9.3pt;
+      font-weight: 700;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9.1pt;
+      margin-bottom: 5px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 4px 0 8px 6mm;
+      font-size: 9.2pt;
+    }
+
+    .drill-table td {
+      padding: 2px 6px 2px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.7pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 7px;
+    }
+
+    .ex-table td {
+      padding: 3px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.82;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9.1pt;
+      line-height: 1.44;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (～代) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 5）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">16</span>か　<ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby> かかります
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col"><ruby>姉<rt>あね</rt></ruby>は まだ <ruby>２０<rt>にじゅう</rt></ruby><span class="hl-bold"><ruby>代<rt>だい</rt></ruby></span>です。</td>
+          <td class="use-col">・Utiliza-se para indicar uma faixa etária ou década do calendário.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby> <span class="hl-bold">かかります</span>。</td>
+          <td class="use-col">・Utiliza-se para informar o tempo ou o gasto necessário para uma atividade.</td>
+        </tr>
+        <tr>
+          <td class="jp-col">この <ruby>時計<rt>とけい</rt></ruby>は <ruby>１万円<rt>いちまんえん</rt></ruby> <span class="hl-bold">します</span>。</td>
+          <td class="use-col">・Utiliza-se para informar ou perguntar o preço de um produto.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>３時間<rt>さんじかん</rt></ruby><span class="hl-bold">も</span> <ruby>待<rt>ま</rt></ruby>ちました。</td>
+          <td class="use-col">・Utiliza-se para destacar uma quantidade surpreendente ou ausência total.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>宿題<rt>しゅくだい</rt></ruby>は <span class="hl-bold">ほとんど</span> <ruby>終<rt>お</rt></ruby>わりました。</td>
+          <td class="use-col">・Utiliza-se para indicar “quase tudo / quase sempre” ou “quase nada”.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp"><ruby>姉<rt>あね</rt></ruby>は まだ <ruby>２０<rt>にじゅう</rt></ruby><ruby>代<rt>だい</rt></ruby>です。</span> Minha irmã mais velha ainda está na faixa dos vinte anos.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos agrupar idades em <strong>faixas de dez anos</strong> (“na faixa dos vinte anos”, “nos cinquenta anos”), acrescentamos “<span class="jp"><ruby>代<rt>だい</rt></ruby></span>” à dezena da idade. Já para falar de uma <strong>década do calendário</strong> (“anos 1990”), usamos “<span class="jp"><ruby>年代<rt>ねんだい</rt></ruby></span>” após o ano inicial da década.<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Dezena de idade ＋ <span class="jp"><ruby>代<rt>だい</rt></ruby></span> ／ Ano ＋ <span class="jp"><ruby>年代<rt>ねんだい</rt></ruby></span></div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>２０<rt>にじゅう</rt></ruby></td>
+        <td class="c-plus">＋<ruby>代<rt>だい</rt></ruby></td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>２０<rt>にじゅう</rt></ruby><span class="hl"><ruby>代<rt>だい</rt></ruby></span></td>
+        <td class="c-pt">faixa dos 20 a 29 anos</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>５０<rt>ごじゅう</rt></ruby></td>
+        <td class="c-plus">＋<ruby>代<rt>だい</rt></ruby></td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>５０<rt>ごじゅう</rt></ruby><span class="hl"><ruby>代<rt>だい</rt></ruby></span></td>
+        <td class="c-pt">faixa dos 50 a 59 anos</td>
+      </tr>
+      <tr>
+        <td class="c-base">１９９０</td>
+        <td class="c-plus">＋<ruby>年代<rt>ねんだい</rt></ruby></td>
+        <td class="c-arr">→</td>
+        <td class="c-res">１９９０<span class="hl"><ruby>年代<rt>ねんだい</rt></ruby></span></td>
+        <td class="c-pt">anos 1990 (de 1990 a 1999)</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>姉<rt>あね</rt></ruby>は まだ <ruby>２０<rt>にじゅう</rt></ruby><span class="hl"><ruby>代<rt>だい</rt></ruby></span>です。</td>
+        <td class="ex-pt">Minha irmã mais velha ainda está na faixa dos vinte anos.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>１９９０年代<rt>せんきゅうひゃくきゅうじゅうねんだい</rt></ruby>の <ruby>音楽<rt>おんがく</rt></ruby>が <ruby>好<rt>す</rt></ruby>きです。</td>
+        <td class="ex-pt">Gosto de música dos anos 1990.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>父<rt>ちち</rt></ruby>は <ruby>５０<rt>ごじゅう</rt></ruby><span class="hl"><ruby>代<rt>だい</rt></ruby></span>です。</td>
+        <td class="ex-pt">Meu pai está na faixa dos cinquenta anos.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>“<span class="jp">～<ruby>代<rt>だい</rt></ruby></span>” e “<span class="jp">～<ruby>年代<rt>ねんだい</rt></ruby></span>” nunca indicam uma idade ou um ano exato, e sim o grupo inteiro daquela década.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (かかる) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp"><ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby> かかります。</span>
+      <span class="sec-pt">Leva trinta minutos até a estação.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Para dizer <strong>quanto tempo leva</strong> ou <strong>quanto custa / gasta</strong> realizar uma atividade ou deslocamento (“leva 30 minutos até a estação”, “viajar custa dinheiro”, “quantas horas leva até o Japão?”), usamos o verbo “<span class="jp">かかる</span>”.
+      </p>
+      <p>
+        Quando falamos de forma geral (“leva tempo / custa dinheiro”), usamos “<span class="jp"><ruby>時間<rt>じかん</rt></ruby>が かかる</span>” ou “<span class="jp">お<ruby>金<rt>かね</rt></ruby>が かかる</span>”. Quando informamos a quantidade exata (“30 minutos”, “quantas horas”), colocamos o número diretamente antes de “<span class="jp">かかる</span>”, sem partícula!<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① <span class="jp"><ruby>時間<rt>じかん</rt></ruby> ／ お<ruby>金<rt>かね</rt></ruby> ＋ がかかる</span> ou <span class="jp">duração / valor ＋ かかる</span></div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby></td>
+        <td class="c-plus">＋かかります</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby> <span class="hl">かかります</span></td>
+        <td class="c-pt">leva 30 minutos até a estação</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>旅行<rt>りょこう</rt></ruby>は お<ruby>金<rt>かね</rt></ruby></td>
+        <td class="c-plus">＋がかかる</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>旅行<rt>りょこう</rt></ruby>は お<ruby>金<rt>かね</rt></ruby><span class="hl">が かかる</span></td>
+        <td class="c-pt">viajar custa dinheiro</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>日本<rt>にほん</rt></ruby>まで <ruby>何時間<rt>なんじかん</rt></ruby></td>
+        <td class="c-plus">＋かかりますか</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>日本<rt>にほん</rt></ruby>まで <ruby>何時間<rt>なんじかん</rt></ruby> <span class="hl">かかりますか</span></td>
+        <td class="c-pt">quantas horas leva até o Japão?</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Conjugação (“<span class="jp">かかる</span>” pertence ao Grupo 1)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp"><span class="hl">かかる</span></td>
+          <td class="jp"><span class="hl">かかります</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp"><span class="hl">かかった</span></td>
+          <td class="jp"><span class="hl">かかりました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp"><span class="hl">かからない</span></td>
+          <td class="jp"><span class="hl">かかりません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp"><span class="hl">かからなかった</span></td>
+          <td class="jp"><span class="hl">かかりませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>駅<rt>えき</rt></ruby>まで <ruby>３０分<rt>さんじゅっぷん</rt></ruby> <span class="hl">かかります</span>。</td>
+        <td class="ex-pt">Leva trinta minutos até a estação.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>旅行<rt>りょこう</rt></ruby>は お<ruby>金<rt>かね</rt></ruby>が <span class="hl">かかる</span>。</td>
+        <td class="ex-pt">Viajar custa dinheiro.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>日本<rt>にほん</rt></ruby>まで <ruby>何時間<rt>なんじかん</rt></ruby> <span class="hl">かかりますか</span>。</td>
+        <td class="ex-pt">Quantas horas leva até o Japão?</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>“<span class="jp">まで</span>” marca o destino em expressões como “<span class="jp"><ruby>駅<rt>えき</rt></ruby>まで</span>”. Para informar o preço de um <em>produto</em> (como um relógio ou uma bolsa), também se usa “<span class="jp">する</span>” (item 3, na próxima página).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (する - preco) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp">この <ruby>時計<rt>とけい</rt></ruby>は <ruby>１万円<rt>いちまんえん</rt></ruby> します。</span>
+      <span class="sec-pt">Este relógio custa dez mil ienes.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando colocamos um <strong>valor em dinheiro</strong> diretamente antes do verbo “<span class="jp">する</span>” (sem usar “<span class="jp">を</span>”!), o verbo ganha o sentido de <strong>“custar”</strong>. Usamos muito essa construção para informar ou perguntar o preço de um produto específico (“este relógio custa 10 mil ienes”, “quanto custa esta bolsa?”).<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Produto ＋ は ／ が ＋ preço ＋ する</div>
+    <div class="sub-rule">Para perguntar o preço, basta usar “<span class="jp">いくら しますか</span>” (informal: “<span class="jp">いくら する</span>”):</div>
+
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base">この とけいは １まんえん</td>
+        <td class="c-plus">＋します</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">この とけいは １まんえん <span class="hl">します</span></td>
+        <td class="c-pt">este relógio custa 10 mil ienes</td>
+      </tr>
+      <tr>
+        <td class="c-base">この バッグは いくら</td>
+        <td class="c-plus">＋しますか</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">この バッグは いくら <span class="hl">しますか</span></td>
+        <td class="c-pt">quanto custa esta bolsa?</td>
+      </tr>
+      <tr>
+        <td class="c-base">この ほんは １０００えん</td>
+        <td class="c-plus">＋します</td>
+        <td class="c-arr">→</td>
+        <td class="c-res">この ほんは １０００えん <span class="hl">します</span></td>
+        <td class="c-pt">este livro custa mil ienes</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Conjugação (a quantia permanece antes de “<span class="jp">する</span>”, sem “<span class="jp">を</span>”)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp"><span class="hl">する</span></td>
+          <td class="jp"><span class="hl">します</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp"><span class="hl">した</span></td>
+          <td class="jp"><span class="hl">しました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp"><span class="hl">しない</span></td>
+          <td class="jp"><span class="hl">しません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp"><span class="hl">しなかった</span></td>
+          <td class="jp"><span class="hl">しませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">この <ruby>時計<rt>とけい</rt></ruby>は <ruby>１万円<rt>いちまんえん</rt></ruby> <span class="hl">します</span>。</td>
+        <td class="ex-pt">Este relógio custa dez mil ienes.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この バッグは いくら <span class="hl">しますか</span>。</td>
+        <td class="ex-pt">Quanto custa esta bolsa?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>本<rt>ほん</rt></ruby>は <ruby>１０００円<rt>せんえん</rt></ruby> <span class="hl">します</span>。</td>
+        <td class="ex-pt">Este livro custa mil ienes.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Compare com o item 2: “<span class="jp">かかる</span>” destaca o gasto ou tempo necessário para uma <em>atividade</em> (viajar, ir até a estação); já “<span class="jp">する</span>” informa o preço de um <em>produto</em> (relógio, bolsa, livro).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (Quantidade + も) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp"><ruby>３時間<rt>さんじかん</rt></ruby>も <ruby>待<rt>ま</rt></ruby>ちました。</span>
+      <span class="sec-pt">Esperei nada menos que três horas.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando colocamos a partícula “<span class="jp">も</span>” logo depois de uma quantidade (número ＋ contador ou unidade de medida), não significa “também” - ela serve para <strong>enfatizar surpresa</strong> porque a quantidade foi <strong>muito maior do que o esperado</strong> (“esperei três horas inteiras!”, “vieram nada menos que dez pessoas!”).
+      </p>
+      <p>
+        Atenção ao segundo uso: com a unidade mínima “<strong>1</strong>” e um predicado <strong>negativo</strong>, “<span class="jp">も</span>” indica <strong>ausência total</strong> (“não gastei <em>nem</em> um iene!”).<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Quantidade ＋ も ＋ predicado</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>３時間<rt>さんじかん</rt></ruby></td>
+        <td class="c-plus">＋も まちました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>３時間<rt>さんじかん</rt></ruby><span class="hl">も</span> まちました</td>
+        <td class="c-pt">esperei nada menos que 3 horas</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>１０人<rt>じゅうにん</rt></ruby></td>
+        <td class="c-plus">＋も きました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>１０人<rt>じゅうにん</rt></ruby><span class="hl">も</span> きました</td>
+        <td class="c-pt">vieram nada menos que 10 pessoas</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>１円<rt>いちえん</rt></ruby></td>
+        <td class="c-plus">＋も つかわなかった</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><ruby>１円<rt>いちえん</rt></ruby><span class="hl">も</span> つかわなかった</td>
+        <td class="c-pt">não gastei nem um iene</td>
+      </tr>
+    </table>
+
+    <div class="sub-heading">② Os dois sentidos de “Quantidade ＋ も”</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 34%;">Estrutura</th>
+          <th style="width: 32%;">Sentido</th>
+          <th style="width: 34%;">Exemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">Quantidade ＋ <span class="hl">も</span> ＋ afirmativo</td>
+          <td>Quantidade surpreendentemente <strong>grande</strong></td>
+          <td class="jp"><ruby>３時間<rt>さんじかん</rt></ruby><span class="hl">も</span> <ruby>待<rt>ま</rt></ruby>ちました</td>
+        </tr>
+        <tr>
+          <td class="jp">Unidade “1” ＋ <span class="hl">も</span> ＋ negativo</td>
+          <td>Ausência total (“<strong>nem um / zero</strong>”)</td>
+          <td class="jp"><ruby>１円<rt>いちえん</rt></ruby><span class="hl">も</span> <ruby>使<rt>つか</rt></ruby>わなかった</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>３時間<rt>さんじかん</rt></ruby><span class="hl">も</span> <ruby>待<rt>ま</rt></ruby>ちました。</td>
+        <td class="ex-pt">Esperei nada menos que três horas.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>１円<rt>いちえん</rt></ruby><span class="hl">も</span> <ruby>使<rt>つか</rt></ruby>わなかった。</td>
+        <td class="ex-pt">Não gastei nem um iene.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>１０人<rt>じゅうにん</rt></ruby><span class="hl">も</span> <ruby>来<rt>き</rt></ruby>ました。</td>
+        <td class="ex-pt">Vieram nada menos que dez pessoas.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>A ideia de surpresa depende do contexto. No Dia 19, compare este uso com “<span class="jp">Quantidade ＋ は</span>” (“pelo menos”) e “<span class="jp">Quantidade ＋ しか～ない</span>” (“apenas / só”).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (ほとんど) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp"><ruby>宿題<rt>しゅくだい</rt></ruby>は ほとんど <ruby>終<rt>お</rt></ruby>わりました。</span>
+      <span class="sec-pt">Quase toda a lição de casa está pronta.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        O advérbio “<span class="jp">ほとんど</span>” indica algo muito perto de 100% e muda a tradução conforme a frase é afirmativa ou negativa:
+      </p>
+    </div>
+
+    <ul class="dot-list">
+      <li>・<strong>Com forma afirmativa (“quase tudo / quase sempre”):</strong> indica que algo está quase concluído ou ocorre na maior parte do tempo (<span class="jp"><ruby>宿題<rt>しゅくだい</rt></ruby>は ほとんど <ruby>終<rt>お</rt></ruby>わりました</span>).</li>
+      <li>・<strong>Com forma negativa (“quase não / quase nada”):</strong> indica uma quantidade ou frequência bem próxima de zero (<span class="jp"><ruby>肉<rt>にく</rt></ruby>は ほとんど <ruby>食<rt>た</rt></ruby>べません</span>).<sup>5</sup></li>
+      <li>・<strong>Antes de um substantivo (“<span class="jp">ほとんどの</span>”):</strong> significa “a maior parte de / quase todos os...” (<span class="jp">ほとんどの <ruby>人<rt>ひと</rt></ruby></span>).</li>
+    </ul>
+
+    <div class="sub-heading">① ほとんど ＋ predicado ／ ほとんどの ＋ substantivo</div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><span class="hl">ほとんど</span></td>
+        <td class="c-plus">＋おわりました</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">ほとんど</span> おわりました</td>
+        <td class="c-pt">está quase tudo pronto</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">ほとんど</span></td>
+        <td class="c-plus">＋たべません</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">ほとんど</span> たべません</td>
+        <td class="c-pt">quase não como</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">ほとんど</span></td>
+        <td class="c-plus">＋いえに います</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">ほとんど</span> いえに います</td>
+        <td class="c-pt">quase sempre fico em casa</td>
+      </tr>
+      <tr>
+        <td class="c-base"><span class="hl">ほとんどの</span></td>
+        <td class="c-plus">＋ひと</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">ほとんどの</span> ひと</td>
+        <td class="c-pt">a maior parte das pessoas</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>宿題<rt>しゅくだい</rt></ruby>は <span class="hl">ほとんど</span> <ruby>終<rt>お</rt></ruby>わりました。</td>
+        <td class="ex-pt">Quase toda a lição de casa está pronta.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>肉<rt>にく</rt></ruby>は <span class="hl">ほとんど</span> <ruby>食<rt>た</rt></ruby>べません。</td>
+        <td class="ex-pt">Quase não como carne.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>休<rt>やす</rt></ruby>みの <ruby>日<rt>ひ</rt></ruby>は <span class="hl">ほとんど</span> <ruby>家<rt>いえ</rt></ruby>に います。</td>
+        <td class="ex-pt">Nos dias de folga, quase sempre fico em casa.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>Na negativa, “<span class="jp">ほとんど～ない</span>” (“quase não”) é mais forte que “<span class="jp">あまり～ない</span>” (“não muito”, Dia 10), mas ainda um passo abaixo de “<span class="jp"><ruby>全然<rt>ぜんぜん</rt></ruby>～ない</span>” (“nada / nunca”, Dia 10).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp"><ruby>代<rt>だい</rt></ruby></span>”, “<span class="jp">かかりました</span>”, “<span class="jp">も</span>”, “<span class="jp">しました</span>” ou “<span class="jp">ほとんど</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      <ruby>姉<rt>あね</rt></ruby>は <ruby>３０<rt>さんじゅう</rt></ruby>（　　　　）です。<ruby>昨日<rt>きのう</rt></ruby>、<ruby>姉<rt>あね</rt></ruby>と <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に <ruby>行<rt>い</rt></ruby>きました。<ruby>店<rt>みせ</rt></ruby>まで バスで <ruby>１時間<rt>いちじかん</rt></ruby>（　　　　）。とても <ruby>混<rt>こ</rt></ruby>んで いて、レジで <ruby>３０分<rt>さんじゅっぷん</rt></ruby>（　　　　） <ruby>待<rt>ま</rt></ruby>ちました。<ruby>新<rt>あたら</rt></ruby>しい バッグは <ruby>１万円<rt>いちまんえん</rt></ruby>（　　　　）。<ruby>私<rt>わたし</rt></ruby>は <ruby>休<rt>やす</rt></ruby>みの <ruby>日<rt>ひ</rt></ruby>は（　　　　） <ruby>家<rt>いえ</rt></ruby>に いますから、<ruby>楽<rt>たの</rt></ruby>しかったです。
+    </div>
+
+    <div class="prompt-line">
+      ❏ Complete as lacunas abaixo seguindo a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>３０分<rt>さんじゅっぷん</rt></ruby>（　　　　）。 <span class="hint-pt">(tempo necessário na forma simples)</span><br>
+      ② <ruby>１万円<rt>いちまんえん</rt></ruby>（　　　　）。 <span class="hint-pt">(preço de um produto na forma simples)</span><br>
+      ③ <ruby>３時間<rt>さんじかん</rt></ruby>（　　） <ruby>待<rt>ま</rt></ruby>った。 <span class="hint-pt">(três horas inteiras)</span>
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① この バッグは いくら しますか。
+      <div class="write-line"></div>
+      ② <ruby>肉<rt>にく</rt></ruby>は ほとんど <ruby>食<rt>た</rt></ruby>べません。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. <ruby>代<rt>だい</rt></ruby>、かかりました、も、しました、ほとんど　／　2. ① かかる　② する　③ も　／　3. ① Quanto custa esta bolsa?　② Quase não como carne.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, repare na diferença entre “<ruby>１時間<rt>いちじかん</rt></ruby> かかりました” (tempo gasto para ir até a loja → <span class="jp">かかる</span>) e “バッグは <ruby>１万円<rt>いちまんえん</rt></ruby> しました” (preço do produto → <span class="jp">する</span>).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 16 (6/6)</div>
+</section>
+
+</body>
+</html>

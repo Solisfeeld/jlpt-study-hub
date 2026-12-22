@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JLPT N4 ぶんぽう ふくしゅう - だい26か</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Helvetica Neue', 'Noto Sans JP', sans-serif;
+      color: #000000;
+      background: #e5e7eb;
+      font-size: 9.4pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 15mm 21mm 13mm 21mm;
+      margin: 8mm auto;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .jp {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+
+    rt {
+      font-size: 0.52em;
+      font-weight: 400;
+      color: #000000;
+      letter-spacing: 0;
+    }
+
+    .hl {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+    }
+
+    .hl-bold {
+      background-color: #d9d9d9;
+      padding: 0 2px;
+      font-weight: 700;
+    }
+
+    .cut {
+      text-decoration: line-through double #000000;
+      text-decoration-thickness: 0.9px;
+    }
+
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6.5mm;
+    }
+
+    .top-left .course-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.3;
+      margin-bottom: 1px;
+    }
+
+    .top-left .fukushuu {
+      font-family: 'M PLUS Rounded 1c', 'Noto Sans JP', sans-serif;
+      font-weight: 300;
+      font-size: 16.5pt;
+      letter-spacing: 0.8px;
+      line-height: 1.2;
+    }
+
+    .top-right {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.2pt;
+      text-align: right;
+      line-height: 1.9;
+    }
+
+    .name-underline {
+      display: inline-block;
+      width: 40mm;
+      border-bottom: 0.9px solid #000000;
+    }
+
+    .lesson-line {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 10.2pt;
+      margin-bottom: 5px;
+    }
+
+    .lesson-num {
+      font-size: 12pt;
+      font-weight: 700;
+      margin: 0 1px;
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 9px;
+      font-size: 8.4pt;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .summary-table th {
+      font-weight: 700;
+      font-size: 8.8pt;
+      background: #ffffff;
+      padding: 5.5px 7px;
+    }
+
+    .summary-table .jp-col {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.78;
+    }
+
+    .summary-table .use-col {
+      font-size: 8.2pt;
+      line-height: 1.4;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sec-title {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.65;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 6px;
+    }
+
+    .sec-title .sec-pt {
+      display: block;
+      text-indent: 0;
+      font-weight: 700;
+    }
+
+    .sec-title-inline {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.6;
+      padding-left: 18px;
+      text-indent: -18px;
+      margin-bottom: 4px;
+    }
+
+    .body-text {
+      text-align: justify;
+      font-size: 9.2pt;
+      line-height: 1.48;
+      margin-bottom: 6px;
+    }
+
+    .body-text p {
+      margin-bottom: 5px;
+    }
+
+    .sub-heading {
+      font-size: 9.3pt;
+      font-weight: 700;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .sub-rule {
+      font-size: 9.1pt;
+      margin-bottom: 5px;
+    }
+
+    .drill-table {
+      border-collapse: collapse;
+      margin: 4px 0 8px 6mm;
+      font-size: 9.2pt;
+    }
+
+    .drill-table td {
+      padding: 2px 6px 2px 0;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .drill-table .c-base { min-width: 26mm; }
+    .drill-table .c-plus { min-width: 17mm; }
+    .drill-table .c-arr  { min-width: 7mm; text-align: center; }
+    .drill-table .c-res  { min-width: 36mm; }
+    .drill-table .c-pt   { padding-left: 8px; white-space: normal; font-family: Arial, sans-serif; }
+
+    .clean-table {
+      width: 96%;
+      border-collapse: collapse;
+      margin: 5px 0 10px 0;
+      font-size: 8.7pt;
+    }
+
+    .clean-table th,
+    .clean-table td {
+      border: 0.8px solid #000000;
+      padding: 4.5px 8px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .clean-table th {
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .ex-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 5px;
+      margin-bottom: 7px;
+    }
+
+    .ex-table td {
+      padding: 3px 0;
+      vertical-align: baseline;
+    }
+
+    .ex-table .ex-jp {
+      width: 55%;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.4pt;
+      line-height: 1.82;
+      padding-right: 8px;
+    }
+
+    .ex-table .ex-pt {
+      width: 45%;
+      font-size: 9.1pt;
+      line-height: 1.44;
+    }
+
+    .dot-list {
+      list-style: none;
+      padding-left: 6px;
+      margin: 4px 0 8px 0;
+    }
+
+    .dot-list li {
+      font-size: 9.1pt;
+      line-height: 1.5;
+      margin-bottom: 3px;
+    }
+
+    .footnotes {
+      margin-top: auto;
+      padding-top: 5px;
+    }
+
+    .bottom-block {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .bottom-block .footnotes {
+      margin-top: 10px;
+      padding-top: 0;
+    }
+
+    .fn-rule {
+      width: 32%;
+      border: none;
+      border-top: 0.7px solid #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .fn-item {
+      font-size: 7.4pt;
+      line-height: 1.42;
+      margin-bottom: 2px;
+      padding-left: 10px;
+      text-indent: -10px;
+    }
+
+    .fn-item sup {
+      margin-right: 3px;
+    }
+
+    .copyright-line {
+      text-align: right;
+      font-size: 8.5pt;
+      margin-top: 6px;
+    }
+
+    .prompt-line {
+      font-size: 9.3pt;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .round-box {
+      border: 1px solid #000000;
+      border-radius: 13px;
+      padding: 12px 16px;
+      margin-bottom: 13px;
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: 9.3pt;
+      line-height: 2.05;
+    }
+
+    .round-box .hint-pt {
+      font-family: Arial, sans-serif;
+      font-size: 8.4pt;
+      color: #222222;
+    }
+
+    .write-line {
+      border-bottom: 0.8px solid #555555;
+      height: 18px;
+      margin: 2px 0 10px 14px;
+    }
+
+    .upside-answer {
+      transform: rotate(180deg);
+      font-family: 'Noto Sans JP', Arial, sans-serif;
+      font-size: 8pt;
+      line-height: 1.6;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== PAGINA 1: CABECALHO + TABELA + PONTO 1 (お～ください) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="top-header">
+      <div class="top-left">
+        <div class="course-line">JLPT N4 ぶんぽう（Bunpro Lesson 7）</div>
+        <div class="fukushuu">ふくしゅう</div>
+      </div>
+      <div class="top-right">
+        <div>（　　）月（　　）日</div>
+        <div>なまえ：<span class="name-underline"></span></div>
+      </div>
+    </div>
+
+    <div class="lesson-line">
+      だい<span class="lesson-num">26</span>か　こちらで お<ruby>待<rt>ま</rt></ruby>ち ください
+    </div>
+
+    <table class="summary-table">
+      <thead>
+        <tr>
+          <th style="width: 52%;">Frases básicas</th>
+          <th style="width: 48%;">Como usar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp-col">こちらで <span class="hl-bold">お<ruby>待<rt>ま</rt></ruby>ち ください</span>。</td>
+          <td class="use-col">・Utiliza-se para fazer um pedido respeitoso em avisos e atendimento.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>に <span class="hl-bold">いらっしゃいます</span>。</td>
+          <td class="use-col">・Utiliza-se como forma respeitosa para “estar”, “ir” ou “vir”.</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>質問<rt>しつもん</rt></ruby>は <span class="hl-bold">ございますか</span>。</td>
+          <td class="use-col">・Utiliza-se como forma muito polida de “あります” (existir / haver).</td>
+        </tr>
+        <tr>
+          <td class="jp-col"><ruby>受付<rt>うけつけ</rt></ruby>は あちら<span class="hl-bold">でございます</span>。</td>
+          <td class="use-col">・Utiliza-se como forma muito polida de “です” para identificar algo.</td>
+        </tr>
+        <tr>
+          <td class="jp-col">お<ruby>荷物<rt>にもつ</rt></ruby>を <span class="hl-bold">お<ruby>持<rt>も</rt></ruby>ちします</span>。</td>
+          <td class="use-col">・Utiliza-se na forma humilde para ações próprias dirigidas a alguém.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title-inline">
+      1. <span class="jp">こちらで お<ruby>待<rt>ま</rt></ruby>ち ください。</span> Aguarde aqui, por favor.
+    </div>
+
+    <div class="body-text">
+      <p>
+        Muito presente em <strong>avisos, placas e atendimento ao cliente</strong>, “<span class="jp">お～ください</span>” (ou “<span class="jp">ご～ください</span>” em certos verbos com “<span class="jp">する</span>”) serve para pedir uma ação com respeito (“aguarde aqui, por favor”, “escreva neste papel, por favor”, “por favor, utilize”).<sup>1</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① <span class="jp">お ＋ raiz sem <span class="cut">ます</span> ＋ ください</span> ／ <span class="jp">ご ＋ substantivo ＋ ください</span></div>
+    <table class="drill-table jp">
+      <tr>
+        <td class="c-base"><ruby>待<rt>ま</rt></ruby>ち<span class="cut">ます</span></td>
+        <td class="c-plus">→ お～ください</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">お<ruby>待<rt>ま</rt></ruby>ち ください</span></td>
+        <td class="c-pt">aguarde, por favor</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>書<rt>か</rt></ruby>き<span class="cut">ます</span></td>
+        <td class="c-plus">→ お～ください</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">お<ruby>書<rt>か</rt></ruby>き ください</span></td>
+        <td class="c-pt">escreva, por favor</td>
+      </tr>
+      <tr>
+        <td class="c-base"><ruby>利用<rt>りよう</rt></ruby><span class="cut">します</span></td>
+        <td class="c-plus">→ ご～ください</td>
+        <td class="c-arr">→</td>
+        <td class="c-res"><span class="hl">ご<ruby>利用<rt>りよう</rt></ruby> ください</span></td>
+        <td class="c-pt">por favor, utilize</td>
+      </tr>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">こちらで <span class="hl">お<ruby>待<rt>ま</rt></ruby>ち ください</span>。</td>
+        <td class="ex-pt">Aguarde aqui, por favor.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">この <ruby>紙<rt>かみ</rt></ruby>に <span class="hl">お<ruby>書<rt>か</rt></ruby>き ください</span>。</td>
+        <td class="ex-pt">Escreva neste papel, por favor.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">どうぞ <span class="hl">ご<ruby>利用<rt>りよう</rt></ruby> ください</span>。</td>
+        <td class="ex-pt">Por favor, utilize.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>1</sup>O uso de “<span class="jp">お</span>” ou “<span class="jp">ご</span>” depende da palavra. Para pedir um favor pessoal a um superior, uma pergunta como “<span class="jp">～て いただけませんか</span>” (Dia 27) soa mais cortês do que “<span class="jp">お～ください</span>”.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (1/6)</div>
+</section>
+
+<!-- ==================== PAGINA 2: PONTO 2 (いらっしゃる) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      2. <span class="jp"><ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>に いらっしゃいます。</span>
+      <span class="sec-pt">O professor está na sala de aula.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        O verbo honorífico “<span class="jp">いらっしゃる</span>” substitui <strong>três verbos de uma vez</strong> - “<span class="jp">いる</span>” (estar), “<span class="jp"><ruby>行<rt>い</rt></ruby>く</span>” (ir) e “<span class="jp"><ruby>来<rt>く</rt></ruby>る</span>” (vir) - quando falamos com respeito sobre a presença ou o deslocamento de outra pessoa! O contexto deixa claro qual dos três sentidos está em uso (nos exemplos 2 e 3, entende-se “vir”).
+      </p>
+      <p>
+        Além disso, a forma contínua “<span class="jp">～ている</span>” também passa para “<span class="jp">～て いらっしゃる</span>” (ex.: <span class="jp"><ruby>読<rt>よ</rt></ruby>んで いらっしゃいます</span>). Assim como “<span class="jp">なさる</span>” (Dia 25), a forma polida troca “<span class="jp">り</span>” por “<span class="jp">い</span>” (“<span class="jp">いらっしゃいます</span>”).<sup>2</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Conjugação de “<span class="jp">いらっしゃる</span>”</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida (irregular em い)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp"><span class="hl">いらっしゃる</span></td>
+          <td class="jp"><span class="hl">いらっしゃいます</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp"><span class="hl">いらっしゃった</span></td>
+          <td class="jp"><span class="hl">いらっしゃいました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp"><span class="hl">いらっしゃらない</span></td>
+          <td class="jp"><span class="hl">いらっしゃいません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp"><span class="hl">いらっしゃらなかった</span></td>
+          <td class="jp"><span class="hl">いらっしゃいませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>先生<rt>せんせい</rt></ruby>は <ruby>教室<rt>きょうしつ</rt></ruby>に <span class="hl">いらっしゃいます</span>。</td>
+        <td class="ex-pt">O professor está na sala de aula.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">いつ <span class="hl">いらっしゃいますか</span>。</td>
+        <td class="ex-pt">Quando o senhor virá?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>先生<rt>せんせい</rt></ruby>は <ruby>何時<rt>なんじ</rt></ruby>に <span class="hl">いらっしゃいますか</span>。</td>
+        <td class="ex-pt">A que horas o professor virá?</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>2</sup>A saudação de lojas e restaurantes “<span class="jp">いらっしゃいませ</span>” (“seja bem-vindo!”) vem justamente de “<span class="jp">いらっしゃる</span>”. Nunca use esse verbo para falar de si mesmo.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (2/6)</div>
+</section>
+
+<!-- ==================== PAGINA 3: PONTO 3 (ございます) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      3. <span class="jp"><ruby>質問<rt>しつもん</rt></ruby>は ございますか。</span>
+      <span class="sec-pt">Há alguma pergunta?</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Quando queremos dizer que <strong>há / existe / está disponível</strong> alguma coisa com um grau de polidez mais elevado do que “<span class="jp">あります</span>” - muito comum no atendimento ao cliente, lojas, anúncios e apresentações formais (“há alguma pergunta?”, “há lugares disponíveis aqui”, “também temos água”) - trocamos “<span class="jp">あります</span>” por “<span class="jp">ございます</span>”.
+      </p>
+      <p>
+        Lembre-se: “<span class="jp">ございます</span>” substitui apenas “<span class="jp">ある</span>” (coisas, perguntas, lugares). Para falar respeitosamente da presença de uma pessoa, usa-se “<span class="jp">いらっしゃる</span>” (item 2).<sup>3</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Compare: Simples × Polida × Mais formal</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+          <th style="width: 36%;">Mais formal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">ある</td>
+          <td class="jp">あります</td>
+          <td class="jp"><span class="hl">ございます</span></td>
+        </tr>
+        <tr>
+          <td class="jp">あった</td>
+          <td class="jp">ありました</td>
+          <td class="jp"><span class="hl">ございました</span></td>
+        </tr>
+        <tr>
+          <td class="jp">ない</td>
+          <td class="jp">ありません</td>
+          <td class="jp"><span class="hl">ございません</span></td>
+        </tr>
+        <tr>
+          <td class="jp">なかった</td>
+          <td class="jp">ありませんでした</td>
+          <td class="jp"><span class="hl">ございませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>質問<rt>しつもん</rt></ruby>は <span class="hl">ございますか</span>。</td>
+        <td class="ex-pt">Há alguma pergunta?</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">こちらに <ruby>席<rt>せき</rt></ruby>が <span class="hl">ございます</span>。</td>
+        <td class="ex-pt">Há lugares disponíveis aqui.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">お<ruby>水<rt>みず</rt></ruby>も <span class="hl">ございます</span>。</td>
+        <td class="ex-pt">Também temos água.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>3</sup>Saudações do dia a dia como “<span class="jp">ありがとうございます</span>” e “<span class="jp">おはようございます</span>” contêm exatamente esse mesmo “<span class="jp">ございます</span>” de polidez elevada.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (3/6)</div>
+</section>
+
+<!-- ==================== PAGINA 4: PONTO 4 (でございます) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      4. <span class="jp"><ruby>受付<rt>うけつけ</rt></ruby>は あちらでございます。</span>
+      <span class="sec-pt">A recepção fica ali.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Se “<span class="jp">ございます</span>” (item 3) é a versão mais formal de “<span class="jp">あります</span>”, então “<span class="jp">でございます</span>” é a versão mais formal de “<span class="jp">です</span>” (“é / sou / fica”)! Usamos muito para <strong>identificar ou apresentar algo formalmente</strong>, sobretudo em atendimento ao cliente e recepção (“a recepção fica ali”, “sou Tanaka, o responsável”, “aqui é a recepção”).
+      </p>
+      <p>
+        Liga-se a substantivos e NA-adjetivos (sem “<span class="jp">な</span>”). Não acrescente diretamente a um I-adjetivo; na negativa, usa-se “<span class="jp">では ございません</span>”.<sup>4</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Compare: Simples × Polida × Mais formal</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+          <th style="width: 36%;">Mais formal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">だ</td>
+          <td class="jp">です</td>
+          <td class="jp"><span class="hl">でございます</span></td>
+        </tr>
+        <tr>
+          <td class="jp">だった</td>
+          <td class="jp">でした</td>
+          <td class="jp"><span class="hl">でございました</span></td>
+        </tr>
+        <tr>
+          <td class="jp">ではない</td>
+          <td class="jp">ではありません</td>
+          <td class="jp"><span class="hl">ではございません</span></td>
+        </tr>
+        <tr>
+          <td class="jp">ではなかった</td>
+          <td class="jp">ではありませんでした</td>
+          <td class="jp"><span class="hl">ではございませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp"><ruby>受付<rt>うけつけ</rt></ruby>は あちら<span class="hl">でございます</span>。</td>
+        <td class="ex-pt">A recepção fica ali.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>担当<rt>たんとう</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby><span class="hl">でございます</span>。</td>
+        <td class="ex-pt">Sou Tanaka, o responsável.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp">こちらは <ruby>受付<rt>うけつけ</rt></ruby><span class="hl">でございます</span>。</td>
+        <td class="ex-pt">Aqui é a recepção.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>4</sup>Compare o item 3 com o item 4: “<span class="jp"><ruby>席<rt>せき</rt></ruby><strong>が ございます</strong></span>” = há lugares (<span class="jp">があります</span>); “<span class="jp"><ruby>受付<rt>うけつけ</rt></ruby><strong>でございます</strong></span>” = é a recepção (<span class="jp">です</span>).
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (4/6)</div>
+</section>
+
+<!-- ==================== PAGINA 5: PONTO 5 (お～する) ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="sec-title">
+      5. <span class="jp">お<ruby>荷物<rt>にもつ</rt></ruby>を お<ruby>持<rt>も</rt></ruby>ちします。</span>
+      <span class="sec-pt">Carregarei sua bagagem.</span>
+    </div>
+
+    <div class="body-text">
+      <p>
+        Aqui entramos na <strong>linguagem humilde</strong>: usamos “<span class="jp">お～する</span>” (ou “<span class="jp">ご～する</span>”) para descrever com humildade uma <strong>ação nossa (ou da nossa equipe) que beneficia ou se dirige à pessoa respeitada</strong> (“carregarei sua bagagem”, “entrarei em contato amanhã”, “vou acompanhá-lo até a estação”).
+      </p>
+      <p>
+        Em verbos japoneses (“<span class="jp"><ruby>持<rt>も</rt></ruby>ちます</span>”), retira-se “<span class="jp">ます</span>” e coloca-se a raiz entre “<span class="jp">お</span>” e “<span class="jp">する</span>”. Em palavras de origem chinesa com “<span class="jp">する</span>” (“<span class="jp"><ruby>連絡<rt>れんらく</rt></ruby>する</span>”), coloca-se “<span class="jp">ご</span>” antes e mantém-se “<span class="jp">する</span>”.<sup>5</sup>
+      </p>
+    </div>
+
+    <div class="sub-heading">① Formação humilde: <span class="jp">お ＋ raiz sem <span class="cut">ます</span> ＋ する</span> ／ <span class="jp">ご ＋ substantivo ＋ する</span></div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 28%;">Forma de partida</th>
+          <th style="width: 34%;">Humilde simples</th>
+          <th style="width: 38%;">Humilde polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="jp">もち<span class="cut">ます</span></td>
+          <td class="jp"><span class="hl">お</span>もち<span class="hl">する</span></td>
+          <td class="jp"><span class="hl">お</span>もち<span class="hl">します</span></td>
+        </tr>
+        <tr>
+          <td class="jp">てつだい<span class="cut">ます</span></td>
+          <td class="jp"><span class="hl">お</span>てつだい<span class="hl">する</span></td>
+          <td class="jp"><span class="hl">お</span>てつだい<span class="hl">します</span></td>
+        </tr>
+        <tr>
+          <td class="jp">れんらくします</td>
+          <td class="jp"><span class="hl">ご</span>れんらく<span class="hl">する</span></td>
+          <td class="jp"><span class="hl">ご</span>れんらく<span class="hl">します</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading">② Conjugação (flexione apenas “<span class="jp">する</span>”)</div>
+    <table class="clean-table">
+      <thead>
+        <tr>
+          <th style="width: 36%;">Forma</th>
+          <th style="width: 30%;">Simples</th>
+          <th style="width: 34%;">Polida</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Não passado afirmativo</td>
+          <td class="jp">おもち<span class="hl">する</span></td>
+          <td class="jp">おもち<span class="hl">します</span></td>
+        </tr>
+        <tr>
+          <td>Passado afirmativo</td>
+          <td class="jp">おもち<span class="hl">した</span></td>
+          <td class="jp">おもち<span class="hl">しました</span></td>
+        </tr>
+        <tr>
+          <td>Não passado negativo</td>
+          <td class="jp">おもち<span class="hl">しない</span></td>
+          <td class="jp">おもち<span class="hl">しません</span></td>
+        </tr>
+        <tr>
+          <td>Passado negativo</td>
+          <td class="jp">おもち<span class="hl">しなかった</span></td>
+          <td class="jp">おもち<span class="hl">しませんでした</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ex-table">
+      <tr>
+        <td class="ex-jp">お<ruby>荷物<rt>にもつ</rt></ruby>を <span class="hl">お<ruby>持<rt>も</rt></ruby>ちします</span>。</td>
+        <td class="ex-pt">Carregarei sua bagagem.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>明日<rt>あした</rt></ruby> <span class="hl">ご<ruby>連絡<rt>れんらく</rt></ruby>します</span>。</td>
+        <td class="ex-pt">Entrarei em contato amanhã.</td>
+      </tr>
+      <tr>
+        <td class="ex-jp"><ruby>駅<rt>えき</rt></ruby>まで <span class="hl">お<ruby>送<rt>おく</rt></ruby>りします</span>。</td>
+        <td class="ex-pt">Vou acompanhá-lo até a estação.</td>
+      </tr>
+    </table>
+
+    <div class="footnotes">
+      <hr class="fn-rule">
+      <div class="fn-item">
+        <sup>5</sup>Há exceções no prefixo, como “<span class="jp">お<ruby>電話<rt>でんわ</rt></ruby>する</span>”. Compare sempre com “<span class="jp">お～になる</span>” (Dia 25): “<span class="jp">お～になる</span>” eleva a ação da <em>outra pessoa</em>, enquanto “<span class="jp">お～する</span>” rebaixa com humildade a <em>nossa</em> ação dirigida a ela.
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (5/6)</div>
+</section>
+
+<!-- ==================== PAGINA 6: EXERCICIOS ==================== -->
+<section class="page">
+  <div class="content">
+    <div class="prompt-line">
+      ❏ Preencha as lacunas com “<span class="jp">でございます</span>”, “<span class="jp">お<ruby>持<rt>も</rt></ruby>ちします</span>”, “<span class="jp">いらっしゃいます</span>”, “<span class="jp">ございます</span>” ou “<span class="jp">お<ruby>待<rt>ま</rt></ruby>ち ください</span>”. (As respostas estão no rodapé da página.)
+    </div>
+    <div class="round-box">
+      「いらっしゃいませ。<ruby>担当<rt>たんとう</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>（　　　　）。お<ruby>荷物<rt>にもつ</rt></ruby>を（　　　　）。」<br>
+      「ありがとうございます。<ruby>先生<rt>せんせい</rt></ruby>は <ruby>今<rt>いま</rt></ruby> <ruby>教室<rt>きょうしつ</rt></ruby>に（　　　　）か。」<br>
+      「はい。こちらに <ruby>席<rt>せき</rt></ruby>が（　　　　）ので、すこし（　　　　）。」
+    </div>
+
+    <div class="prompt-line">
+      ❏ Transforme os verbos abaixo seguindo a indicação entre parênteses.
+    </div>
+    <div class="round-box">
+      ① <ruby>待<rt>ま</rt></ruby>つ <span class="hint-pt">(pedido respeitoso com お～ください)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿<br>
+      ② <ruby>来<rt>く</rt></ruby>る <span class="hint-pt">(verbo honorífico específico - forma de dicionário)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿<br>
+      ③ <ruby>持<rt>も</rt></ruby>つ <span class="hint-pt">(forma humilde com お～する - forma de dicionário)</span> → ＿＿＿＿＿＿＿＿＿＿＿＿
+    </div>
+
+    <div class="prompt-line">
+      ❏ Traduza as frases abaixo para o português.
+    </div>
+    <div class="round-box">
+      ① この <ruby>紙<rt>かみ</rt></ruby>に お<ruby>書<rt>か</rt></ruby>き ください。
+      <div class="write-line"></div>
+      ② <ruby>担当<rt>たんとう</rt></ruby>の <ruby>田中<rt>たなか</rt></ruby>でございます。
+      <div class="write-line" style="margin-bottom: 2px;"></div>
+    </div>
+
+    <div class="bottom-block">
+      <div class="upside-answer">
+        1. でございます、お<ruby>持<rt>も</rt></ruby>ちします、いらっしゃいます、ございます、お<ruby>待<rt>ま</rt></ruby>ち ください　／　2. ① お<ruby>待<rt>ま</rt></ruby>ち ください　② いらっしゃる　③ お<ruby>持<rt>も</rt></ruby>ちする　／　3. ① Escreva neste papel, por favor.　② Sou Tanaka, o responsável.
+      </div>
+      <div class="footnotes">
+        <hr class="fn-rule">
+        <div class="fn-item">
+          <sup>1</sup>Na questão 1, observe a troca de perspectiva: o atendente usa forma humilde para a própria ação (“お<ruby>持<rt>も</rt></ruby>ちします”), forma muito polida para identificar-se e oferecer assentos (“でございます / ございます”) e forma honorífica para o professor e o visitante (“いらっしゃいます / お<ruby>待<rt>ま</rt></ruby>ち ください”).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-line">Material independente de estudo | Bunpro N4 Grammar - Dia 26 (6/6)</div>
+</section>
+
+</body>
+</html>
