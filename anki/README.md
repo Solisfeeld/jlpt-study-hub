@@ -6,12 +6,14 @@
 
 | Arquivo | Cartões | Organização |
 |---|---:|---|
-| [`JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) | 1.500 | Kaishi 1.5k: 41 semanas (01 a 29 com 30 cartões; 30 a 40 com 55; 41 com 25) |
+| [`JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) | 1.500 | Kaishi 1.5k: 41 semanas (01 a 29 com 30 cartões; 30 a 40 com 55; 41 com 25) — opcional/complementar no N4 |
 | [`JLPT-Expressions.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Expressions.apkg) | 676 | N4: 7 semanas; N5: grupos originais da Tuttle Publishing |
 | [`JLPT-Kanji-Hirakan.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Kanji-Hirakan.apkg) | 325 | N4: 19 semanas; N5: 14 semanas (1 cartão na semana 14) |
 | [`JLPT-Vocabulary.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary.apkg) | 2.760 | N4: 29 semanas; N5: 27 semanas |
 | [`JLPT-Vocabulary-Rikai.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary-Rikai.apkg) | 569 | N5: 7 blocos; N4: 1 bloco |
 | **Total** | **5.830** | |
+
+O pacote `JLPT-Listening.apkg` (Kaishi 1.5k) permanece disponível na Release como material opcional/complementar, fora da rotina obrigatória do cronograma N4.
 
 ### Rikai — distribuição dos blocos
 

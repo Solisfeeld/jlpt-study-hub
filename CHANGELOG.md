@@ -2,6 +2,9 @@
 
 ## Não publicado
 
+- Atualização do cronograma JLPT N4 (`cronogramas/JLPT-N4-2027.md`, `README.md` e `anki/README.md`) para manter no máximo dois baralhos Anki ativos por dia útil: `JLPT-Listening.apkg` (Kaishi 1.5k) passa a ser opcional/complementar (com reavaliação sugerida em agosto de 2027), preservando os links e o pacote na Release `v2.1.0`.
+- Inversão da ordem após Kanji Hirakan N4: `Gramática e Expressões — N4` (semanas 20–26) entra antes do `Vocabulário Sistemático Rikai` (semanas 27–34), antecipando a conclusão dos cartões novos do Anki para o início de agosto de 2027 (~4 meses de margem até a prova).
+- Inclusão da orientação de shadowing leve com os áudios de frase no verso do `Tango N4` e de escuta prévia sem olhar o PDF antes dos balões nos diálogos do Irodori (`cronogramas/JLPT-N4-2027.md` e `cronogramas/SPEAKING-N4.md`).
 - Inclusão dos 37 arquivos-fonte HTML padronizados das apostilas de gramática JLPT N4 (`Dia-01.html` a `Dia-37.html`) em `gramatica/N4/html/`.
 - Correção da ordem das opções no 1º exercício (preenchimento de lacunas) das 37 apostilas N4, com embaralhamento completo (sem opções na mesma posição do gabarito) e regeneração dos PDFs em `gramatica/N4/light/` e `gramatica/N4/dark/`.
 - Reorganização das 37 apostilas de gramática JLPT N4 em `gramatica/N4/light/` (leitura clara / impressão) e `gramatica/N4/dark/` (leitura noturna).

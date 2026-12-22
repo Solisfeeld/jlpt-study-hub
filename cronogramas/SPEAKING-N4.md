@@ -16,7 +16,7 @@ Abram juntos a página do PDF e o link de áudios indicados na tabela. Os balõe
 
 Sigam as instruções da página, normalmente nesta ordem:
 
-1. **Listening — ouvir:** reproduzam os áudios indicados no exercício, acompanhando o diálogo nos balões.
+1. **Listening — ouvir:** reproduzam cada diálogo uma primeira vez sem olhar o PDF (escuta cega) e, em seguida, ouçam novamente acompanhando o diálogo nos balões.
 2. **Shadowing — imitar:** ouçam os mesmos áudios novamente e repitam as falas em voz alta, imitando a pronúncia, o ritmo e a entonação.
 3. **Speaking — conversar:** desliguem o áudio. Cada um assume um personagem e vocês reproduzem o diálogo juntos. Depois, troquem os papéis e repitam sem ler, mudando as informações conforme a situação.
 

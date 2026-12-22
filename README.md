@@ -6,7 +6,7 @@ Coleção de materiais de estudo para o JLPT N5 e N4, com flashcards Anki, apost
 
 | Baralho | Cartões | Conteúdo | Arquivo |
 |---|---:|---|---|
-| Compreensão Auditiva | 1.500 | Kaishi 1.5k PT-BR | [`JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) |
+| Compreensão Auditiva *(opcional)* | 1.500 | Kaishi 1.5k PT-BR (complementar, fora da rotina obrigatória do N4) | [`JLPT-Listening.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Listening.apkg) |
 | Gramática e Expressões | 676 | N5 (Tuttle Publishing, 347) e N4 (329) | [`JLPT-Expressions.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Expressions.apkg) |
 | Kanji Sistemático Hirakan | 325 | N5 (131) e N4 (194) | [`JLPT-Kanji-Hirakan.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Kanji-Hirakan.apkg) |
 | Vocabulário Sistemático | 2.760 | N5 (1.327) e N4 (1.433) | [`JLPT-Vocabulary.apkg`](https://github.com/Solisfeeld/jlpt-study-hub/releases/latest/download/JLPT-Vocabulary.apkg) |
@@ -31,13 +31,14 @@ Clicar no nome de um arquivo `.apkg` inicia o download direto da versão mais re
 
 ## Sequência de estudos do N4
 
-1. Compreensão Auditiva (6 cartões por dia útil), Vocabulário Sistemático — N4 Tango e Kanji Hirakan + KanjiStudy.
-2. Ao terminar os cartões novos de Kanji, iniciar o Vocabulário Rikai.
-3. Ao terminar o Rikai, iniciar Gramática e Expressões.
-4. Ao terminar o Tango, aumentar a Compreensão Auditiva para 11 cartões por dia útil.
-5. Continuar as revisões dos baralhos já concluídos.
+Rotina com no máximo dois baralhos ativos por dia útil:
 
-O vocabulário N5 (Hirakan) não entra no cronograma N4.
+1. Vocabulário Sistemático — N4 Tango (com repetição oral leve das frases com áudio no verso) e Kanji Hirakan + KanjiStudy.
+2. Ao terminar os cartões novos de Kanji, iniciar Gramática e Expressões — N4.
+3. Ao terminar Gramática e Expressões — N4, iniciar o Vocabulário Sistemático Rikai (cruzando apenas as semanas finais do Tango e seguindo sozinho na reta final).
+4. Continuar as revisões dos baralhos já concluídos.
+
+O vocabulário N5 (Hirakan) não entra no cronograma N4. O baralho de Compreensão Auditiva (Kaishi 1.5k) é opcional/complementar, fora da rotina obrigatória, podendo ser reavaliado a partir de agosto de 2027.
 
 Em paralelo ao Anki e ao KanjiStudy, a gramática segue duas fases:
 
