@@ -1,7 +1,8 @@
 # Histórico de versões
 
-## Não publicado
+## v2.1.1 — 2026-12-24
 
+- Correção da leitura do cartão `引き出し` (*drawer*, N4 Tango, semana 02) em `JLPT-Vocabulary.apkg`: o campo `Kana` passa de `引きひきだし` para `ひきだし`. Os demais pacotes permanecem iguais aos da v2.1.0.
 - Atualização do cronograma JLPT N4 (`cronogramas/JLPT-N4-2027.md`, `README.md` e `anki/README.md`) para manter no máximo dois baralhos Anki ativos por dia útil: `JLPT-Listening.apkg` (Kaishi 1.5k) passa a ser opcional/complementar (com reavaliação sugerida em agosto de 2027), preservando os links e o pacote na Release `v2.1.0`.
 - Inversão da ordem após Kanji Hirakan N4: `Gramática e Expressões — N4` (semanas 20–26) entra antes do `Vocabulário Sistemático Rikai` (semanas 27–34), antecipando a conclusão dos cartões novos do Anki para o início de agosto de 2027 (~4 meses de margem até a prova).
 - Inclusão da orientação de shadowing leve com os áudios de frase no verso do `Tango N4` e de escuta prévia sem olhar o PDF antes dos balões nos diálogos do Irodori (`cronogramas/JLPT-N4-2027.md` e `cronogramas/SPEAKING-N4.md`).

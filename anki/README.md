@@ -1,8 +1,8 @@
 # Baralhos Anki
 
-## Arquivos da Release v2.1.0
+## Arquivos da Release v2.1.1
 
-[Abrir a página da Release v2.1.0](https://github.com/Solisfeeld/jlpt-study-hub/releases/tag/v2.1.0) (notas da versão e lista de arquivos). Clicar no nome de um arquivo (`.apkg` ou `SHA256SUMS.txt`) inicia o download direto da versão mais recente.
+[Abrir a página da Release v2.1.1](https://github.com/Solisfeeld/jlpt-study-hub/releases/tag/v2.1.1) (notas da versão e lista de arquivos). Clicar no nome de um arquivo (`.apkg` ou `SHA256SUMS.txt`) inicia o download direto da versão mais recente.
 
 | Arquivo | Cartões | Organização |
 |---|---:|---|
