@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## v2.1.2 — 2026-12-30
+
+- Correção do tempo verbal na tradução da frase de exemplo do cartão `クリーニング` (*dry cleaner's, dry cleaning*, N4 Tango, semana 03) em `JLPT-Vocabulary.apkg`: o campo `SentenceMeaning` passa de `I took my suit to the dry cleaner's.` para `I will take my suit to the dry cleaner's.`, acompanhando `出します`. Os demais pacotes permanecem iguais aos da v2.1.1.
+
 ## v2.1.1 — 2026-12-24
 
 - Correção da leitura do cartão `引き出し` (*drawer*, N4 Tango, semana 02) em `JLPT-Vocabulary.apkg`: o campo `Kana` passa de `引きひきだし` para `ひきだし`. Os demais pacotes permanecem iguais aos da v2.1.0.
